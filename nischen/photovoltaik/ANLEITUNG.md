@@ -13,7 +13,7 @@ Die ganze Arbeit in der richtigen Reihenfolge. Bei jedem Schritt steht, **was du
 
 | Wer | Was |
 |---|---|
-| **Du** (oder dein Kollege) | anrufen, Videocall, Abschluss, Zugänge, Kampagnen anklicken, einmal im Monat Werbekosten eintragen |
+| **Du** | anrufen, Videocall, Abschluss, Zugänge, Kampagnen anklicken, einmal im Monat Werbekosten eintragen |
 | **Claude** | Kundenordner erzeugen: Vertrag, Mails, Anzeigen-Bilder, Seiten, Kampagnentexte |
 | **Die Zentrale** | Anfragen verteilen, erinnern, Stand sammeln, Reports und Rechnungs-Erinnerungen |
 | **Der Kunde** | Fotos, Zugänge, zwei Links, Rückruf jeder Anfrage in 1 Stunde, montags kurz Knöpfe tippen |
@@ -39,15 +39,14 @@ Alles Klick für Klick in **„4 Vorbereiten – Meta, Google, Netlify, deine Da
 1. **Facebook-Seite** „Clickculture“ und **Business-Portfolio** bei Meta anlegen. Die **Business-ID**
    notieren (Einstellungen → Unternehmensinfos).
 2. **Google-Ads-Verwaltungskonto** anlegen (kostenlos, Kunden-ID notieren) und **Netlify-Konto**.
-3. **Zentrale einrichten** (ca. 20 Minuten): „1 Zentrale einrichten“. Mit deinem Kollegen teilen
-   (Google „Freigeben“, Bearbeiter).
+3. **Zentrale einrichten** (ca. 20 Minuten): „1 Zentrale einrichten“.
 4. **Deine Daten** an zwei Stellen eintragen: in der Steckbrief-Vorlage (Blatt „Deine Daten“) und in der
    Zentrale (Blatt „Einstellungen“). Lange Nummern mit `'` davor. „Kleinunternehmer“ an beiden Stellen gleich.
 5. **Einmal prüfen lassen** (Anwalt oder Steuerberater): Vereinbarung, Beispielrechnungen,
    Teilnahmebedingungen.
 
-**Tipp:** Vor dem ersten echten Kunden einmal einen **Probelauf wie mit einem echten Kunden** machen: Ein
-Kollege spielt den Kunden, mit **seiner** E-Mail, seinem Facebook, seinem Google-Konto und seiner Karte. Er
+**Tipp:** Vor dem ersten echten Kunden einmal einen **Probelauf wie mit einem echten Kunden** machen: Jemand
+aus deinem Umfeld spielt den Kunden, mit **eigener** E-Mail, eigenem Facebook, Google-Konto und eigener Karte und
 bekommt alle Mails und geht die Zugänge-Anleitung selbst durch. Alles läuft wie echt, mit einem einzigen
 Unterschied: **Nichts wird veröffentlicht bzw. aktiviert** (Schritt 7, Punkt 4 entfällt). Ohne laufende
 Anzeigen kostet die hinterlegte Karte nichts. Danach aufräumen: Hilfe „Schritt 6“, „Nach einem Probelauf aufräumen“.

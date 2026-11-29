@@ -31,7 +31,7 @@ Versehen etwas ändern.
    Die Datei öffnen → oben „Datei“ → „Als Google Tabellen speichern“. Ab jetzt nur noch diese
    Google-Version benutzen (die .xlsx kannst du löschen).
 2. **Deine Daten:** Blatt „Einstellungen“ → alle gelben Felder ausfüllen. Bei „Hinweise gehen an“
-   deine E-Mail, gern mit Komma auch die deines Kollegen.
+   deine Geschäfts-E-Mail.
 3. **Code einfügen:** Menü „Erweiterungen“ → „Apps Script“. Im Editor alles löschen. Die Datei
    „3 Zentrale-Code – in Apps Script einfügen.txt“ öffnen, alles kopieren, einfügen. Oben auf das Disketten-Symbol (Speichern).
    Oben links „Unbenanntes Projekt“ anklicken → „Clickculture Zentrale“.
@@ -81,7 +81,7 @@ Fertig. Ab jetzt läuft alles von selbst.
 - **Grenzen von Google** (kostenloses Konto): etwa 100 Mails am Tag. Das reicht für ca. 10 Kunden.
   Darüber Google Workspace (dann 1.500 am Tag).
 - **Datenschutz:** In „Anfragen“ stehen Namen und Telefonnummern von Privatleuten. Die Tabelle
-  nur mit deinem Kollegen teilen, nie öffentlich. Ins Repo kommt sie nie.
+  mit niemandem teilen, nie öffentlich. Ins Repo kommt sie nie.
 
 ## Für Claude (Technik)
 

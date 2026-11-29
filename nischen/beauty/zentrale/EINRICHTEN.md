@@ -10,7 +10,7 @@ Sie ist **eine eigene Tabelle**, getrennt von der Photovoltaik-Zentrale. Die PV-
 
 | Wann | Was passiert |
 |---|---|
-| Ihr füllt das Formular „Neuer Kunde“ aus | Studio angelegt, Vereinbarung ausgefüllt (mit Gewinnspiel-Absatz), Willkommens-Mail mit Link zur Schritte-Seite ans Studio |
+| Du füllst das Formular „Neuer Kunde“ aus | Studio angelegt, Vereinbarung ausgefüllt (mit Gewinnspiel-Absatz), Willkommens-Mail mit Link zur Schritte-Seite ans Studio |
 | Studio arbeitet seine Schritte-Seite ab | Vereinbarung angenommen (Name und Zeit gespeichert, Kopie als PDF per Mail), Links, Fotos, Kalender-Prüfung, Facebook-Einladung, Karte. Mail an den Betreuer, wenn er etwas tun muss |
 | Studio kommt nicht weiter | Alle 2 Werktage Erinnerung mit den offenen Schritten, nach 3 Erinnerungen Mail an den Betreuer: anrufen |
 | Alle Schritte erledigt | Mail an den Betreuer „alles da“ mit Fotos-Ordner und „Text für Claude“ |
@@ -40,8 +40,8 @@ Sie ist **eine eigene Tabelle**, getrennt von der Photovoltaik-Zentrale. Die PV-
 1. **Hochladen:** drive.google.com → „Neu“ → „Datei hochladen“ → „2 Beauty-Zentrale – in Google Drive hochladen.xlsx“.
    Die Datei öffnen → oben „Datei“ → „Als Google Tabellen speichern“. Ab jetzt nur noch diese
    Google-Version benutzen (die .xlsx kannst du löschen).
-2. **Eure Daten:** Blatt „Einstellungen“ → alle gelben Felder ausfüllen. Bei „Hinweise gehen an“
-   deine E-Mail, gern mit Komma auch die deines Kollegen.
+2. **Deine Daten:** Blatt „Einstellungen“ → alle gelben Felder ausfüllen. Bei „Hinweise gehen an“
+   deine Geschäfts-E-Mail.
 3. **Code einfügen:** Menü „Erweiterungen“ → „Apps Script“. Im Editor alles löschen. Die Datei
    „3 Beauty-Zentrale-Code – in Apps Script einfügen.txt“ öffnen, alles kopieren, einfügen. Oben auf das Disketten-Symbol (Speichern).
    Oben links „Unbenanntes Projekt“ anklicken → „Clickculture Beauty-Zentrale“.
@@ -66,7 +66,7 @@ Sie ist **eine eigene Tabelle**, getrennt von der Photovoltaik-Zentrale. Die PV-
    „1 · Einrichten“ → beim ersten Mal „Weiter“ und zulassen (Google fragt jetzt auch nach **Kalender**: zulassen) →
    danach nochmal „1 · Einrichten“. Die Meldung sagt „Die Automatik läuft“.
    *Kein Menü?* Steht oben neben dem Dateinamen „.XLSX“, ist es noch nicht die Google-Version (Schritt 1).
-7. **Eure Daten:** Blatt „Einstellungen“ → Meta Business-ID, **eure Facebook-E-Mail** (die Adresse, mit der ihr bei Facebook angemeldet seid: Die Studios laden sie ein), Google-Ads-Verwaltungskonto, Anschrift, Steuernummer, IBAN.
+7. **Deine Daten:** Blatt „Einstellungen“ → Meta Business-ID, **deine Facebook-E-Mail** (die Adresse, mit der du bei Facebook angemeldet bist: Die Studios laden sie ein), Google-Ads-Verwaltungskonto, Anschrift, Steuernummer, IBAN.
    Dann Menü „Clickculture“ → **„Übersicht und Formular als Lesezeichen“** → beide Links als Lesezeichen speichern.
 8. **Testen** (10 Minuten, mit dir selbst als Studio):
    - Lesezeichen **„Neuer Kunde“** → als Studio dich selbst eintragen (deine E-Mail, eine Leistung, z. B. `Test | 30`,
@@ -78,16 +78,10 @@ Sie ist **eine eigene Tabelle**, getrennt von der Photovoltaik-Zentrale. Die PV-
      **„Termin absagen“** → der Kalendereintrag verschwindet.
    - Aufräumen: im Blatt „Kunden“ beim Test-Studio Status **Beendet**, TEST-Zeilen in „Termine“ und „Rechnungen“ löschen.
 
-9. **Mit deinem Kollegen teilen:** oben rechts „Freigeben“ → seine E-Mail → **Bearbeiter**. Er sieht und bearbeitet
-   alles, die Automatik läuft aber weiter in **deinem** Konto (bzw. dem Agentur-Konto). Das Menü „Clickculture“
-   funktioniert auch bei ihm (beim ersten Mal muss er zulassen).
-10. **Team eintragen:** Blatt „Einstellungen“ → **„Hinweise gehen an“**: eure beiden E-Mails mit Komma →
-   **„Wer ist im Team?“**: `Max = max@mail.de; Tom = tom@mail.de` (eure Namen, Vorname reicht). Im Formular
-   „Neuer Kunde“ wählt ihr dann den Betreuer aus, und alle Mails zu diesem Studio gehen an ihn.
+9. **Team:** „Wer ist im Team?“ bleibt leer. Alle Mails zu allen Studios gehen dann an „Hinweise gehen an“.
 
 **Ein Konto für die Zentrale:** Die Studios geben ihren Kalender für das Google-Konto frei, unter dem die Zentrale
-läuft. Am besten ein eigenes Agentur-Konto (z. B. Google Workspace mit eurer Domain), auf das ihr beide zugreifen
-könnt. Läuft sie unter einem privaten Konto, kann nur dessen Inhaber Apps Script und Gmail-Entwürfe sehen.
+läuft. Am besten das Geschäftskonto (kontakt.clickculture@gmail.com, später Google Workspace mit eigener Domain).
 
 Fertig. Ab jetzt läuft alles von selbst.
 
@@ -108,7 +102,7 @@ Fertig. Ab jetzt läuft alles von selbst.
   **Google-Workspace-Konto** betreiben (ca. 7 € im Monat, dann 1.500 Mails am Tag). Die Zentrale warnt dich morgens,
   wenn es knapp wird.
 - **Datenschutz:** In „Termine“ stehen Namen, Telefonnummern und E-Mails von Privatleuten. Du verarbeitest sie im Auftrag der Studios (Auftragsverarbeitungsvertrag, Vereinbarung §6). Alte Zeilen (älter als 12 Monate) einmal im Quartal löschen. Die Tabelle
-  nur mit deinem Kollegen teilen, nie öffentlich. Ins Repo kommt sie nie.
+  mit niemandem teilen, nie öffentlich. Ins Repo kommt sie nie.
 
 ## Für Claude (Technik)
 

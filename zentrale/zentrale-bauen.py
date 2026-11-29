@@ -96,7 +96,7 @@ EINSTELLUNGEN = [  # (Schlüssel, Einstellung, Vorgabe, Hilfe)
     ("agentur_iban", "IBAN", "", ""),
     ("agentur_kleinunternehmer", "Kleinunternehmer (§ 19 UStG)?", "", "Ja = keine Umsatzsteuer. Muss genauso sein wie im Steckbrief, Blatt „Deine Daten“"),
     ("§", "Automatik", None, None),
-    ("benachrichtigung_an", "Hinweise gehen an", "", "deine E-Mail; mehrere mit Komma, z. B. auch dein Kollege"),
+    ("benachrichtigung_an", "Hinweise gehen an", "", "deine Geschäfts-E-Mail"),
     ("geschaeftszeiten", "Geschäftszeiten der Kunden", "8-18", "nur in dieser Zeit zählen die Minuten bis zum Rückruf"),
     ("arbeitstage", "Arbeitstage", "Mo-Fr", "Mo-Fr oder Mo-Sa"),
     ("rueckruf_minuten", "Erinnern nach … Minuten ohne Rückruf", 60, ""),
@@ -247,7 +247,7 @@ def bauen():
     ak.conditional_formatting.add("A2:J1000", FormulaRule(
         formula=['AND(ISNUMBER($H2),$H2<=TODAY(),$G2<>"Kunde",$G2<>"kein Interesse")'], fill=ORANGE))
     ak["H1"].comment = Comment("Datum eintragen, dann kommt es morgens in der Mail „Heute anrufen“. Orange = heute dran.", "Zentrale")
-    ak["I1"].comment = Comment("Wer ruft an? Z. B. dein Name oder der deines Kollegen.", "Zentrale")
+    ak["I1"].comment = Comment("Wer ruft an? Z. B. dein Name.", "Zentrale")
     ak.auto_filter.ref = "A1:J1000"
 
     # ------------------------------------------------ Kunden

@@ -1,15 +1,10 @@
 # Verkaufsskript: Beauty-Studios und Praxen gewinnen
 
-> Allgemein, nicht pro Kunde. Ihr seid zu zweit: Liste der Studios in der Beauty-Zentrale, Blatt „Akquise“.
-> Bei jedem Studio in Spalte „Wer“ eintragen, wer von euch sich kümmert. Morgens bekommt jeder seine eigene Liste.
+> Allgemein, nicht pro Kunde. Die Liste der Studios steht in der Beauty-Zentrale, Blatt „Akquise“. Morgens kommt
+> von selbst die Liste, wer heute dran ist.
 
-## Zu zweit: wer macht was
-
-- **Wer ein Studio anspricht, betreut es auch** (bleibt Ansprechpartner bis zum Ende). Im Formular „Neuer Kunde“: „Wer
-  betreut das Studio?“. Dieser Name steht in allen Mails und Anleitungen an das Studio.
-- **Die Technik** (Kundenordner, Seiten, Kampagnen, Zentrale) macht, wer von euch das besser kann. Kann derselbe sein.
-- **Zum Gespräch gern zu zweit**, vor allem bei Praxen: einer redet, einer zeigt am Tablet und füllt das Formular „Neuer Kunde“ aus.
 - Nie dasselbe Studio doppelt ansprechen: vorher in „Akquise“ nachsehen.
+- Im Formular „Neuer Kunde“ bei „Wer betreut das Studio?“ deinen Vornamen eintragen. Er steht in den Mails an das Studio.
 
 ## Wen wir ansprechen
 
@@ -35,7 +30,7 @@ Deshalb so:
    Nachricht (Vorlage unten). Kein Massenversand.
 3. **Empfehlung:** Jeder zufriedene Kunde kennt andere Studios. Fragen!
 
-> „Hallo, ich bin [Name] von Clickculture aus [Ort]. Mein Kollege [Name] und ich machen für Studios wie Ihres Online-Terminbuchung über
+> „Hallo, ich bin [Name] von Clickculture aus [Ort]. Ich mache für Studios wie Ihres Online-Terminbuchung über
 > Facebook und Instagram: Die Kundin sieht Ihre Anzeige, wählt direkt einen freien Termin in Ihrem
 > Kalender und bestätigt per E-Mail. Kein Telefonieren, keine Fake-Anfragen. Darf ich Ihnen in 20 Minuten zeigen,
 > wie das mit Ihrem Namen aussieht?“
@@ -92,7 +87,7 @@ mit 15 % vorausgefüllt. Du entscheidest.
 | „Werbung für Ästhetik ist doch heikel.“ (Ärzte) | „Genau. Unsere Vorlagen halten das Heilmittelwerbegesetz ein: kein Vorher/Nachher, keine Rabatte, kein ‚Botox‘ in der Anzeige. Sie geben alles vor dem Start frei.“ |
 | „Zu teuer.“ | „Sie zahlen uns nur, wenn eine neue Kundin kauft. Das Einzige, was fest ist, ist Ihr Werbebudget, und das bestimmen Sie.“ |
 | „Ein Gewinnspiel? Dann kommen nur Schnäppchenjäger.“ | „Teilnehmen kann nur, wer einen echten Termin bucht und per E-Mail bestätigt. Gewinnen tun wenige, alle anderen sind ganz normale Neukundinnen.“ |
-| „Sie sind ja nur zu zweit.“ | „Genau deshalb haben Sie einen festen Ansprechpartner, der Ihr Studio kennt. Und das System läuft rund um die Uhr: Buchung, Bestätigung, Erinnerung.“ |
+| „Sie sind ja allein.“ | „Genau deshalb haben Sie einen festen Ansprechpartner, der Ihr Studio kennt. Und das System läuft rund um die Uhr: Buchung, Bestätigung, Erinnerung.“ |
 | „Schicken Sie mir Infos.“ | „Mache ich. Aber 20 Minuten zeigen mehr: Sie sehen Ihre eigene Seite mit Ihrem Namen.“ |
 
 ## Abschluss

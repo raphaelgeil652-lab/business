@@ -13,7 +13,7 @@ Probekunde Muster Solartechnik (fiktiv). Stand: 16.11.2026.
 konnte ich deshalb nicht selbst ansehen. Ausgewertet habe ich zwei Sammlungen, die Anzeigen mit
 Ad-Library-ID beschreiben, allerdings nur als Text, nicht als Bild. Deutsche Beispiele fehlen
 fast ganz. **Eine eigene Durchsicht der Ad Library im Browser (Suche „Photovoltaik“, Land DE)
-ist der nächste Schritt, den nur du oder dein Kollege machen könnt.**
+ist der nächste Schritt, den nur du selbst machen kannst.**
 
 ### Was in echten PV-Anzeigen beobachtbar ist (beschrieben, nicht gesehen)
 

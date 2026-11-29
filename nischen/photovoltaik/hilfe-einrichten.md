@@ -28,7 +28,7 @@ senden. Er nimmt an: in seinem Konto „Verwaltung“ → „Zugriff und Sicherh
 
 *Im Probelauf geprüft: Konto anlegen und Conversion. Einladung, Zahlungsart und Verknüpfen noch nicht.*
 
-**Beim Probelauf:** Am besten spielt ein Kollege den Kunden, mit seiner E-Mail, seinem Google-Konto und seiner
+**Beim Probelauf:** Am besten spielt jemand aus deinem Umfeld den Kunden, mit eigener E-Mail, seinem Google-Konto und seiner
 Karte. Dann läuft alles wie echt. Nur am Ende der Google-Kampagne **nicht „Kampagne veröffentlichen“** klicken,
 sondern schließen (sie bleibt unter Kampagnen → „Entwürfe“). Machst du den Probelauf allein mit deiner eigenen
 E-Mail: Die Einladung entfällt, und die Google-Kampagne nur bis zum Bildschirm mit den Zahlungsdaten durchklicken.

@@ -23,7 +23,7 @@
  *  9. 1. des Monats: Werbekosten eintragen, Rechnungen · 3. des Monats: Monatsreports als Entwurf in Gmail
  * 10. Täglich 7 Uhr: Akquise-Liste, Warnung wenn das Mail-Kontingent knapp wird (Gewinnspiele zieht die Zentrale nicht)
  *
- * Zu zweit: Einstellung „team“ (Name = E-Mail), Spalte „Betreuer“ im Blatt „Kunden“ und „Wer“ im Blatt „Akquise“.
+ * Mehrere Betreuer (optional, heute leer): Einstellung „team“ (Name = E-Mail), Spalte „Betreuer“ im Blatt „Kunden“ und „Wer“ im Blatt „Akquise“.
  *   Hinweise gehen an alle in „Hinweise gehen an“; die Akquise-Liste und Report-Entwürfe an die zuständige Person.
  *
  * Einrichtung: Blatt „Start“ in der Tabelle oder nischen/beauty/zentrale/EINRICHTEN.md. An diesem Code nichts ändern.
@@ -119,7 +119,7 @@ function einrichten() {
   if (!s.agentur_business_id) hinweise.push('Im Blatt „Einstellungen“ fehlt die Meta Business-ID (steht auf der Schritte-Seite der Studios).');
   ui.alert('Clickculture Beauty-Zentrale',
     'Die Automatik läuft. 6 Zeitpläne sind aktiv.\n\n' +
-    (url ? 'Zwei Lesezeichen für euch beide (Menü „Übersicht und Formular als Lesezeichen“): die Übersicht aller Studios und das Formular „Neuer Kunde“. Damit braucht ihr die Tabelle im Alltag nicht.\n\n' : '') +
+    (url ? 'Zwei Lesezeichen für dich (Menü „Übersicht und Formular als Lesezeichen“): die Übersicht aller Studios und das Formular „Neuer Kunde“. Damit braucht ihr die Tabelle im Alltag nicht.\n\n' : '') +
     (hinweise.length ? 'Noch zu tun:\n- ' + hinweise.join('\n- ') : 'Alles bereit. Zur Sicherheit die Web-App-Adresse einmal in einem privaten Browserfenster öffnen: Es muss „Diese Adresse ist in Ordnung“ erscheinen. Danach: „4 · Test-Buchung durchspielen“.'),
     ui.ButtonSet.OK);
 }
@@ -130,7 +130,7 @@ function lesezeichen() {
   if (!basis_(s) || !s.schluessel) { SpreadsheetApp.getUi().alert('Erst die Einrichtung abschließen (Web-App-Adresse und „1 · Einrichten“).'); return; }
   var a = function (url, text) { return '<p><a href="' + esc_(url) + '" target="_blank" style="font-size:17px;font-weight:700;">' + text + '</a><br><span style="font-size:11px;color:#6B665D;word-break:break-all;">' + esc_(url) + '</span></p>'; };
   SpreadsheetApp.getUi().showModalDialog(HtmlService.createHtmlOutput('<div style="font-family:Arial,sans-serif;font-size:14px;">' +
-    '<p>Beide Links öffnen und als Lesezeichen speichern (am Handy: Teilen → Zum Home-Bildschirm). Gilt für euch beide, nicht weitergeben.</p>' +
+    '<p>Beide Links öffnen und als Lesezeichen speichern (am Handy: Teilen → Zum Home-Bildschirm). Nur für dich, nicht weitergeben.</p>' +
     a(teamLink_(s, ''), 'Übersicht aller Studios') + a(formularLink_(s), 'Neuer Kunde (Formular fürs Gespräch)') + '</div>').setWidth(520).setHeight(300), 'Lesezeichen');
 }
 
@@ -2411,7 +2411,7 @@ function metaKasten_(k, s, form) {
     p('<b>Werbetreibender und Zahler</b> (EU-Pflicht): im Werbeanzeigenmanager → Einstellungen des Werbekontos → beide Male „' + esc_(k.firma || k.betrieb) + '“.') +
     p('<b>Pixel:</b> Events Manager → Datenquellen verbinden → Web → Name „' + b + '“ → mit dem Werbekonto verbinden. Die ID unten eintragen.') +
     p('<b>Partnerzugriff für euer Portfolio:</b> Einstellungen → Partner → Hinzufügen → „Gewähre einem Partner Zugriff auf deine Assets“ → Business-ID <code>' + esc_(s.agentur_business_id || '[fehlt in den Einstellungen]') + '</code> → Seite, Werbekonto und Pixel, jeweils volle Kontrolle.') +
-    p('Im <b>Clickculture-Portfolio</b>: Einstellungen → Werbekonten bzw. Seiten → das Konto von ' + b + ' → <b>Personen zuweisen</b> (euch beide).') +
+    p('Im <b>Clickculture-Portfolio</b>: Einstellungen → Werbekonten bzw. Seiten → das Konto von ' + b + ' → <b>Personen zuweisen</b> (dich selbst).') +
     p('Unten Werbekonto-ID (Werbeanzeigenmanager oben links, nur Ziffern) und Pixel-ID eintragen → <b>„Meta fertig“</b>. Das Studio bekommt dann die Mail „Karte hinterlegen“.') +
     '</ol>' + metaFormular_(k, form) + '</div>';
 }

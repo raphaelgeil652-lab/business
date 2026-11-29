@@ -32,8 +32,8 @@ Photovoltaik ist pausiert und liegt unverändert in `../photovoltaik/`.
 
 ## Worauf es ankommt
 
-- **Ihr seid zu zweit.** Jedes Studio hat einen festen **Betreuer** (du oder dein Kollege), dessen Name und Nummer
-  in allen Mails stehen. Die Zentrale schickt jedem seine Akquise-Liste, seine Studio-Hinweise und seine Report-Links. Zusammen klären: Aufteilung, Auftritt (z. B. GbR), Rechnungen.
+- **Ein fester Ansprechpartner:** du. Dein Name und deine Nummer stehen in allen Mails an das Studio. Alle Hinweise,
+  Akquise-Listen und Report-Links der Zentrale gehen an die Geschäfts-E-Mail.
 
 - **Eine Behandlung pro Studio**, und nur, wer sie darf: Laser mit NiSV-Fachkunde, Faltenbehandlung nur Ärzte
   (Hyaluron auch Heilpraktiker), Bleaching nur Zahnärzte. Das Formular „Neuer Kunde“ prüft das.

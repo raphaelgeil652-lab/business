@@ -1,17 +1,17 @@
 # Beauty: So läuft es (Stand 21.11.2026)
 
-Ein Studio gewinnen, starten, betreuen. In der Reihenfolge, wie es passiert. Ihr tippt nichts in Tabellen ab
-und springt nicht zwischen Dateien hin und her. Ihr füllt **ein Formular** aus. Den Rest machen die Zentrale,
+Ein Studio gewinnen, starten, betreuen. In der Reihenfolge, wie es passiert. Du tippst nichts in Tabellen ab
+und springst nicht zwischen Dateien hin und her. Du füllst **ein Formular** aus. Den Rest machen die Zentrale,
 das Studio auf seiner eigenen Seite und Claude.
 
 | Wer | macht was |
 |---|---|
-| **Ihr** | Gespräch führen und dabei das Formular ausfüllen · auf Mails der Zentrale reagieren (meist ein Klick) · Meta im Portfolio des Studios einrichten · Kampagnen anlegen |
-| **Das Studio** | arbeitet seine **Schritte-Seite** ab (Link kommt per Mail): Vereinbarung annehmen, Fotos hochladen, Kalender freigeben, euch bei Facebook einladen, Karte hinterlegen |
-| **Die Zentrale** | schickt alle Mails von selbst: Willkommen, Vereinbarung, Erinnerungen, Rechnungen, Termine, Reports. Sie meldet euch, wenn etwas zu tun ist |
+| **Du** | Gespräch führen und dabei das Formular ausfüllen · auf Mails der Zentrale reagieren (meist ein Klick) · Meta im Portfolio des Studios einrichten · Kampagnen anlegen |
+| **Das Studio** | arbeitet seine **Schritte-Seite** ab (Link kommt per Mail): Vereinbarung annehmen, Fotos hochladen, Kalender freigeben, dich bei Facebook einladen, Karte hinterlegen |
+| **Die Zentrale** | schickt alle Mails von selbst: Willkommen, Vereinbarung, Erinnerungen, Rechnungen, Termine, Reports. Sie meldet sich bei dir, wenn etwas zu tun ist |
 | **Claude** | baut aus dem „Text für Claude“ und den Fotos die Terminseite, die Anzeigen und den Kampagnen-Assistenten und **stellt die Seite selbst auf Netlify online** |
 
-Ihr braucht zwei Lesezeichen (Handy und Laptop). Beide stehen in der Zentrale im Menü
+Du brauchst zwei Lesezeichen (Handy und Laptop). Beide stehen in der Zentrale im Menü
 **„Clickculture → Übersicht und Formular als Lesezeichen“**:
 
 - **Übersicht:** alle Studios. Je Studio eine Team-Seite mit allen Knöpfen.
@@ -19,9 +19,9 @@ Ihr braucht zwei Lesezeichen (Handy und Laptop). Beide stehen in der Zentrale im
 
 ---
 
-## Einmal vorbereiten (ca. 30 Minuten, zu zweit)
+## Einmal vorbereiten (ca. 30 Minuten)
 
-Die Zentrale habt ihr schon eingerichtet. Für die neue Version:
+Die Zentrale hast du schon eingerichtet. Für die neue Version:
 
 1. In der Zentrale **Erweiterungen → Apps Script** → alles im Editor löschen → den Inhalt von
    **„3 Beauty-Zentrale-Code“** einfügen → Speichern (Diskette).
@@ -32,9 +32,9 @@ Die Zentrale habt ihr schon eingerichtet. Für die neue Version:
    „Einrichten“ von selbst an. Nichts geht verloren.
 4. Blatt **„Einstellungen“**, gelbe Felder:
    - **Meta Business-ID** der Agentur (`2264672317797144`, mit `'` davor eintippen),
-   - **Eure Facebook-E-Mail**: die Adresse, mit der ihr bei Facebook angemeldet seid. Die Studios laden genau diese ein,
+   - **Deine Facebook-E-Mail**: die Adresse, mit der du bei Facebook angemeldet bist. Die Studios laden genau diese ein,
    - **Anschrift, Steuernummer, IBAN**. Sind die drei da, gehen Rechnungen von selbst als PDF raus,
-   - **„Wer ist im Team?“**: `Raphael = geschaeft@…; Volkan = geschaeft@…`. Ihr könnt beide dieselbe Geschäfts-Adresse nehmen.
+   - **„Wer ist im Team?“** bleibt leer. Dann gehen alle Mails an die Geschäfts-Adresse.
 5. **Clickculture → Übersicht und Formular als Lesezeichen** → beide Links öffnen → als Lesezeichen speichern
    (am iPhone: Teilen → Zum Home-Bildschirm).
 6. **Netlify:** Tarif **Personal** (ca. 9 $ im Monat). Der kostenlose Tarif war nach zwei Testseiten leer. Dann gehen alle Seiten offline.
@@ -48,7 +48,7 @@ und eine Sperre kann auf das Verwaltungskonto abfärben.
 ## Schritt 1 · Studios finden
 
 Persönlich vorbeigehen oder über Instagram anschreiben. **Keine Kaltanrufe bei Praxen** (Ärzte, Zahnärzte).
-Die Liste steht in der Zentrale, Blatt „Akquise“. In der Spalte „Wer“ steht, wer von euch dran ist. Morgens kommt
+Die Liste steht in der Zentrale, Blatt „Akquise“. Die Spalte „Wer“ kannst du leer lassen. Morgens kommt
 von selbst die Mail „Heute dran“. Texte: „1 Verkaufsskript“ und „2 Nachfass-Nachrichten“.
 
 ## Schritt 2 · Das Gespräch (30 Minuten, vor Ort oder Video)
@@ -63,10 +63,10 @@ von selbst die Mail „Heute dran“. Texte: „1 Verkaufsskript“ und „2 Nac
    - **Seine Leistungen**, so wie das Studio sie nennt: Name, Minuten, Preis. Jede Zeile ist online buchbar.
    - **Kalender:** Adresse seines Google-Kalenders. Dann im Wochenraster antippen, wann online gebucht werden darf
      (Knöpfe „Mo–Fr 9–18“ helfen). Alles, was in seinem Google-Kalender steht, ist automatisch belegt, auch Kundinnen,
-     die anders gebucht haben. Takt und Pausen müsst ihr nicht festlegen.
+     die anders gebucht haben. Takt und Pausen musst du nicht festlegen.
    - **Gewinnspiel, die wichtigste Frage im Gespräch:** „Womit verdienen Sie am meisten?“ Die **3 stärksten Leistungen**
      auswählen. Jede wird ein Hauptgewinn mit eigener Anzeige („Gewinne eine gratis Wimpernverlängerung“). Den Anzeigentext
-     schlägt das Formular selbst vor, ihr könnt ihn kürzen. Darunter die Zusatzgewinne (Vorschlag: 5 × 20 % und 5 × 40 % Rabattgutschein, auf der Anzeige steht dann „+ 10 Rabattgutscheine“). Das Gewinnspiel startet mit dem Anlegen. Später rotieren:
+     schlägt das Formular selbst vor, du kannst ihn kürzen. Darunter die Zusatzgewinne (Vorschlag: 5 × 20 % und 5 × 40 % Rabattgutschein, auf der Anzeige steht dann „+ 10 Rabattgutscheine“). Das Gewinnspiel startet mit dem Anlegen. Später rotieren:
      über „Kundendaten ändern“ andere Leistungen wählen, dann Claude die Anzeigen neu bauen lassen. Bei Ärzten und Zahnärzten
      gibt es kein Gewinnspiel (das Formular blendet es aus).
    - **Neukundenangebot** (freiwillig): nur wenn das Studio zusätzlich ein festes Angebot will. Steht dann oben auf der Terminseite.
@@ -75,7 +75,7 @@ von selbst die Mail „Heute dran“. Texte: „1 Verkaufsskript“ und „2 Nac
      **Werbebudget** vor (geht komplett an Meta). Alles mit * ist Pflicht.
    - Etwas falsch? Team-Seite → **„Kundendaten ändern“**.
 3. **„Kunde anlegen“** tippen. Ab jetzt läuft es von selbst:
-   - Das Studio bekommt die **Willkommens-Mail** mit dem Knopf zu seiner Schritte-Seite. Der Betreuer bekommt eine Kopie.
+   - Das Studio bekommt die **Willkommens-Mail** mit dem Knopf zu seiner Schritte-Seite. Du bekommst eine Kopie.
    - Die Vereinbarung ist ausgefüllt und wartet dort auf den Klick „Annehmen“.
 
 Am besten öffnet das Studio die Schritte-Seite noch im Gespräch und nimmt die Vereinbarung gleich an.
@@ -84,7 +84,7 @@ Am besten öffnet das Studio die Schritte-Seite noch im Gespräch und nimmt die 
 
 Auf seiner Schritte-Seite steht bei jedem Schritt eine Anleitung und ein Knopf:
 
-1. Vereinbarung annehmen. Das Studio und ihr bekommen sie **als PDF mit Annahme-Nachweis** (Name, Zeit, Browser,
+1. Vereinbarung annehmen. Das Studio und du bekommen sie **als PDF mit Annahme-Nachweis** (Name, Zeit, Browser,
    Prüfsumme). Gespeichert ist sie zusätzlich im Blatt „Verträge“.
 2. Links zu Impressum und Datenschutz.
 3. Wer behandelt (Name, Qualifikation).
@@ -92,23 +92,23 @@ Auf seiner Schritte-Seite steht bei jedem Schritt eine Anleitung und ein Knopf:
 5. Fotos hochladen, direkt vom Handy. Beim Gewinnspiel fragt die Seite **je ein Foto zu den 3 Gewinnspiel-Leistungen**
    (kommt groß in die Anzeige), dazu Studio und Team.
 6. Google-Kalender freigeben. Der Knopf „Freigabe prüfen“ zeigt sofort ✓. Nur wenn das Studio einen Google-Kalender hat.
-7. **Clickculture bei Facebook einladen.** Das Studio legt ein Business-Portfolio an (ein Formular) und lädt eure
+7. **Clickculture bei Facebook einladen.** Das Studio legt ein Business-Portfolio an (ein Formular) und lädt deine
    Facebook-E-Mail mit „Volle Kontrolle“ ein. Mehr nicht. Die Anleitung steht Klick für Klick auf der Schritte-Seite.
-8. **Karte hinterlegen.** Kommt erst, wenn ihr Meta eingerichtet habt: Das Studio bekommt eine Mail, der Knopf öffnet
+8. **Karte hinterlegen.** Kommt erst, wenn du Meta eingerichtet hast: Das Studio bekommt eine Mail, der Knopf öffnet
    direkt die Zahlungsseite seines Werbekontos.
 
 Alle Felder sind Pflicht. Jeder erledigte Schritt lässt sich über „Ändern“ korrigieren (außer der angenommenen Vereinbarung).
 
-**Euer Teil, nur wenn eine Mail kommt:**
+**Dein Teil, nur wenn eine Mail kommt:**
 
-- **„… hat euch bei Facebook eingeladen“**: Team-Seite des Studios → Kasten **„Meta einrichten“**. Die Klickliste führt euch
+- **„… hat dich bei Facebook eingeladen“**: Team-Seite des Studios → Kasten **„Meta einrichten“**. Die Klickliste führt dich
   durch alles im Portfolio des Studios: Einladung annehmen, Seite, Werbekonto (Europe/Berlin, EUR), Werbetreibender und
-  Zahler, Pixel, Partnerzugriff für euer Portfolio. Am Ende Werbekonto-ID und Pixel-ID eintragen → **„Meta fertig“**.
+  Zahler, Pixel, Partnerzugriff für dein Portfolio. Am Ende Werbekonto-ID und Pixel-ID eintragen → **„Meta fertig“**.
   Das Studio bekommt dann von selbst die Mail „Karte hinterlegen“.
 - **„kommt nicht weiter: bitte anrufen“**: kommt nach drei Erinnerungen ohne Fortschritt. Anrufen und die Schritte zusammen machen.
 
-**Wichtigste Regel bei Meta:** Seite und Werbekonto legt ihr **im Portfolio des Studios** an, nie in eurem. Dann gehören
-sie dem Studio, und eine Sperre bei euch trifft nicht alle Studios. Die Karte gibt das Studio selbst ein.
+**Wichtigste Regel bei Meta:** Seite und Werbekonto legst du **im Portfolio des Studios** an, nie in deinem. Dann gehören
+sie dem Studio, und eine Sperre bei dir trifft nicht alle Studios. Die Karte gibt das Studio selbst ein.
 Klickwege: „Hilfe – Meta mit dem Studio einrichten“.
 
 Die Zentrale erinnert das Studio alle zwei Werktage von selbst. In der Erinnerung stehen genau die Schritte, die noch fehlen.
@@ -119,14 +119,14 @@ Die Mail kommt von selbst, sobald das Studio alles für Seite und Anzeigen erled
 
 1. Die Fotos kamen als Mails „Foto … von *Studio*“. Die Anhänge speichern.
 2. Claude schicken: die Fotos und den **„Text für Claude“** aus der Mail, dazu „Baue die Seite für *kürzel*“.
-3. Claude **stellt die Seite selbst online** (`https://kürzel.netlify.app`) und schickt euch den Kundenordner mit dem
+3. Claude **stellt die Seite selbst online** (`https://kürzel.netlify.app`) und schickt dir den Kundenordner mit dem
    **Kampagnen-Assistenten** und den **Anzeigen-Bildern**.
 
 ## Schritt 5 · Freigabe durch das Studio und Kampagnen
 
 1. Team-Seite des Studios → **„Studio um Freigabe bitten“**. Das Studio bekommt eine Mail und sieht auf seiner
    Schritte-Seite seine Terminseite und seine Anzeigen. Es tippt **„Passt so“** oder schreibt, was anders sein soll.
-   Ein Änderungswunsch kommt per Mail zu euch: an Claude weitergeben, Claude stellt die neue Fassung online, dann wieder
+   Ein Änderungswunsch kommt per Mail zu dir: an Claude weitergeben, Claude stellt die neue Fassung online, dann wieder
    „Studio um Freigabe bitten“.
 2. **Kampagnen:** den **Kampagnen-Assistenten** öffnen („2 Kampagnen-Assistent“ im Kundenordner). Jeder Schritt hat ein
    Häkchen, jeder Text einen Knopf „Kopieren“. Er fängt mit der Messung an: Die Pixel-ID steht schon auf der **Team-Seite**
@@ -137,7 +137,7 @@ Die Mail kommt von selbst, sobald das Studio alles für Seite und Anzeigen erled
 
 ## Schritt 6 · Testen und live
 
-1. Auf der Seite des Studios einen Termin mit eurer E-Mail buchen → in der Mail bestätigen → steht er im Kalender
+1. Auf der Seite des Studios einen Termin mit deiner E-Mail buchen → in der Mail bestätigen → steht er im Kalender
    des Studios? Beim Gewinnspiel steht „Sie sind jetzt im Lostopf“. → über den Link in der Bestätigung wieder absagen.
 2. Kampagnen aktivieren.
 3. Team-Seite → **„Jetzt live schalten“** (erst nach der Freigabe durch das Studio). Das Studio bekommt von selbst die Mail „Ihre Werbung läuft“.
@@ -154,14 +154,14 @@ Kurze Teilnahmebedingungen über einen kleinen Link. Die Zentrale zieht **nicht*
 
 ## Neue Kampagnen, jederzeit
 
-Kampagnen sind nicht festgelegt. Wenn ihr für ein Studio etwas Neues bewerben wollt (Saison, neues Angebot, andere
+Kampagnen sind nicht festgelegt. Wenn du für ein Studio etwas Neues bewerben willst (Saison, neues Angebot, andere
 Zielgruppe), schreibt Claude in einem Satz: **„Neue Kampagne für *kürzel*: Thema, was beworben wird, Budget pro Monat.“**
 Claude schreibt die Anzeigen, prüft sie gegen die Werberegeln des Studios und schickt einen Ordner mit Bildern und eigenem
 Kampagnen-Assistenten. Die Terminseite bleibt dieselbe. Vor dem Start einmal vom Studio absegnen lassen.
 
-## Schritt 7 · Laufend: was von selbst passiert und was ihr tut
+## Schritt 7 · Laufend: was von selbst passiert und was du tust
 
-| Was | Wer | Ihr tut |
+| Was | Wer | Du tust |
 |---|---|---|
 | Buchung, Bestätigung, Kalendereintrag, Erinnerung 24 h vorher, Absage | Zentrale | nichts |
 | Abends 19 Uhr meldet das Studio per Knopf: erschienen · nicht erschienen · gekauft | Studio | nichts |
@@ -170,20 +170,20 @@ Kampagnen-Assistenten. Die Terminseite bleibt dieselbe. Vor dem Start einmal vom
 | 1. des Monats: Provisions-Rechnung für den Vormonat als PDF ans Studio | Zentrale | Geld da → Team-Seite „Bezahlt“ |
 | 1. des Monats: Mail „Monatsreports: je Studio ein Klick“ | Zentrale | Link → Werbekosten aus Meta eintragen, zwei Sätze → „Report senden“ → kurz anrufen |
 | Fehler oder Warnung (z. B. Mail-Kontingent knapp) | Zentrale | steht in der Mail |
-| Erster Kauf eines Studios: Mail an euch | Zentrale | Studio anrufen, gratulieren, um eine Google-Bewertung und ein kurzes Zitat für eure Fallbeispiele bitten |
-| Studio hört auf | ihr | Team-Seite „Pausieren“, Kampagnen in Meta pausieren |
+| Erster Kauf eines Studios: Mail an dich | Zentrale | Studio anrufen, gratulieren, um eine Google-Bewertung und ein kurzes Zitat für deine Fallbeispiele bitten |
+| Studio hört auf | du | Team-Seite „Pausieren“, Kampagnen in Meta pausieren |
 
 **Mail-Grenze:** Ein kostenloses Google-Konto darf ca. 100 Mails am Tag schicken. Das reicht für ca. 20 Buchungen.
 Ab 4–5 Studios die Zentrale in Google Workspace umziehen. Die Zentrale warnt vorher.
 
 ---
 
-## Was ihr nicht mehr macht
+## Was du nicht mehr machst
 
 - Keine Excel-Tabelle, kein Steckbrief, keine Zeile in die Zentrale kopieren.
 - Keine Vereinbarung als PDF verschicken und unterschreiben lassen. Das Studio nimmt sie per Klick an, Name und Zeit sind gespeichert.
 - Keine Willkommens-Mail, Zugänge-Anleitung oder Kalender-Anleitung von Hand. Alles steht auf der Schritte-Seite.
-- Keine Rechnungen von Hand. Ausnahme: IBAN oder Steuernummer fehlen in den Einstellungen. Dann sagt euch die Zentrale Bescheid.
+- Keine Rechnungen von Hand. Ausnahme: IBAN oder Steuernummer fehlen in den Einstellungen. Dann sagt dir die Zentrale Bescheid.
 - Keine Netlify-Formulare und keinen Webhook. Rückruf-Wünsche gehen direkt an die Zentrale.
 - Die Seite nicht selbst hochladen: Das macht Claude. Und nicht neu hochladen, nur weil Pixel-ID oder Conversion dazukommen.
 - Seite und Anzeigen nicht per Mail zur Freigabe schicken: Das Studio gibt sie auf seiner Schritte-Seite frei.

@@ -41,7 +41,7 @@ täglich 8 Uhr ───────────► Erinnerung alle 2 Werktage (
 Team-Seite „Freigabe“ ───► Studio sieht Seite (seite/termin.html?demo=1) und Anzeigen (seite/anzeigen/vorschau.html), tippt
                            „Passt so“ oder schreibt einen Änderungswunsch → Mail an den Betreuer
 montags 8 Uhr ───────────► Wochenbericht ans Studio (neue Termine, erschienen, gekauft, diese Woche) + offene Stände
-Team-Seite (ihr) ────────► Pixel-ID, Google-Conversion, Seitenadresse · „Jetzt live schalten“ → Mail „Ihre Werbung läuft“
+Team-Seite (du) ─────────► Pixel-ID, Google-Conversion, Seitenadresse · „Jetzt live schalten“ → Mail „Ihre Werbung läuft“
                            Monatsreport mit Werbekosten senden · Rechnung „Bezahlt“ · Pausieren
 ```
 

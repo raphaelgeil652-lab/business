@@ -125,15 +125,15 @@ nie „Botox“ (Formular lehnt es ab), kein Vorher/Nachher, keine Verlosung/Rab
 erst Beratung; Bleaching nur Zahnarztpraxen, sachlich; Laser nur mit NiSV-Fachkunde, „dauerhaft“ nie ohne Hinweis auf
 Sitzungen; alle: Meta 18+, Häkchen „mindestens 18“, Art.-9-Einwilligung, keine Gesundheitsfragen im Formular. Keine
 Kaltanrufe bei Praxen (BVerwG). Vier erfundene Beispielstudios (`beispiele-bauen.py`, aus `daten.json`) liegen im Repo,
-echte nie (`.gitignore`). **Zu zweit:** Betreuer je Studio (Formular), „Wer ist im Team?“ in den Einstellungen,
-Akquise-Liste je Person. Mail-Grenze: kostenloses Google-Konto ~100 Mails/Tag, ab 4–5 Studios Workspace. Offen:
+echte nie (`.gitignore`). **Allein (seit 29.11.2026, kein Geschäftspartner mehr):** alles läuft über den Nutzer und die Geschäfts-E-Mail;
+„Wer ist im Team?“ bleibt leer (Mehr-Betreuer-Funktion ist im Code erhalten, aber ungenutzt). Mail-Grenze: kostenloses Google-Konto ~100 Mails/Tag, ab 4–5 Studios Workspace. Offen:
 Vereinbarung anwaltlich prüfen, Meta-Werbebibliothek von Hand, Meta „Gesundheit und Wellness“ beim ersten Studio prüfen.
 Recherche: `research_notes/Beauty …/`, Bericht `reports/Beauty Nischen Profitabilität Deutschland.md`.
 
 **Photovoltaik (pausiert seit 20.11.2026, Grund: laut Kontakt aus der PV-Branche laufen Meta/Google dort schwach):** Grundlage ist das nischenneutrale Betriebshandbuch (Claude-Doc,
 https://claude.ai/artifact/7DSh95Hfrp17kLRnNLXftN) und `modul-photovoltaik.md`.
 **Der Ablauf steht in `nischen/photovoltaik/ANLEITUNG.md`** (Vorbereiten + 8 Schritte in der
-Reihenfolge, wie man an den Kunden rangeht; einfache Sprache, auch für den Kollegen). Sie ist die eine
+Reihenfolge, wie man an den Kunden rangeht; einfache Sprache). Sie ist die eine
 Ablaufbeschreibung: Finder-Ordner, Kunden-README, Checkliste der Zentrale, Verkaufsskript und
 `hilfe-einrichten.md` folgen ihren Schritten und Namen; bei Änderungen alle zusammen nachziehen.
 Nutzer-Vorgabe: einfachster Start, alles in Reihenfolge, Überschriften sagen, worauf man klickt;
@@ -161,7 +161,7 @@ annehmen, Netlify-Wege, Webhook mit `?key=`, „Events testen“, Seite löschen
 holt man im Tag Manager, der sich über „Verwalten → Einrichten“ öffnet (nichts senden). Klickweg in
 `kampagnen.md`; die Kampagnen-Bildschirme ab „Gebote“ sind noch ungeprüft (Google hing mit VPN). Der Kunde
 bekommt mit der Willkommens-Mail die **Zugänge-Anleitung** (`texte/zugaenge-anleitung.md`, Finder „4b“): Meta
-und Google Klick für Klick auch ohne bestehende Konten. Probelauf „wie echt“: ein Kollege spielt den Kunden
+und Google Klick für Klick auch ohne bestehende Konten. Probelauf „wie echt“: jemand spielt den Kunden
 (eigene E-Mail, Konten, Karte), nur Veröffentlichen/Aktivieren entfällt. Livegang nur mit Impressum- und
 Datenschutz-Link des Kunden; seine Datenschutzerklärung muss Netlify, Meta-Pixel und Google Ads nennen.
 **Repo ist öffentlich:** echte Kundenordner (gitignored), Anfragen, IBAN nie ins Repo; nur der fiktive
@@ -407,7 +407,7 @@ und **`10k-websites`** (unverändert, maßgeblich für den Webseitenbau, siehe o
 
 **Strategie (Nutzer, 23.11.2026), in dieser Reihenfolge:**
 1. **Jetzt:** Kosmetikstudios, Wimpern/Brauen/Nägel, PMU, Laser (Kosmetik mit NiSV) mit **Gewinnspiel-Anzeigen** und Provision.
-   Erster Kunde: Kate Cosmetics (Volkan geht hin). Ziel: Ergebnisse messen und **Rezensionen/Fallbeispiele sammeln**.
+   Erster Kunde: Kate Cosmetics (der Nutzer geht selbst hin). Ziel: Ergebnisse messen und **Rezensionen/Fallbeispiele sammeln**.
 2. **Danach:** höherpreisige Nischen (Faltenbehandlung/Hyaluron, Bleaching) mit **sachlichen Anzeigen ohne Gewinnspiel**
    (HWG/Berufsordnung). Dort voraussichtlich **feste Monatsgebühr statt Provision** (Ärzte dürfen nicht pro Patient zahlen,
    § 31 MBO-Ä; vorher Medizinrecht-Anwalt fragen).
@@ -415,10 +415,10 @@ und **`10k-websites`** (unverändert, maßgeblich für den Webseitenbau, siehe o
 
 **Beauty ist aktiver Fokus (seit 20.11.2026), Version 2 fertig gebaut (20.11.2026):** Formular „Neuer Kunde“,
 Schritte-Seite fürs Studio, Team-Seite, automatische Mails/Erinnerungen/Rechnungen/Reports, Terminseite mit Online-Buchung
-(211 + 20 Tests), Anzeigen, Finder-Ordner. **Beauty-Zentrale ist eingerichtet (Nutzer, 20.11.2026; läuft unter dem gemeinsamen Geschäftskonto, „Wer ist im
+(211 + 20 Tests), Anzeigen, Finder-Ordner. **Beauty-Zentrale ist eingerichtet (Nutzer, 20.11.2026; läuft unter dem Geschäftskonto, „Wer ist im
 Team?“ bleibt leer, alles geht an die Geschäfts-E-Mail).** **Nächster Schritt:** neuen Code in die Zentrale
 („Neue Version“ bereitstellen, „1 · Einrichten“), Einstellungen ausfüllen, Lesezeichen, dann Probelauf 2 wie echt
-(Kollege spielt das Studio, Kate Cosmetics über das Formular neu anlegen). Vorher Meta-Werbebibliothek
+(jemand spielt das Studio, Kate Cosmetics über das Formular neu anlegen). Vorher Meta-Werbebibliothek
 von Hand ansehen und Vorlagen der ersten Behandlung anwaltlich prüfen lassen.
 
 Photovoltaik ist pausiert, Kfz und Küchen sind zurückgestellt. Alles bleibt vollständig erhalten, nichts löschen.
