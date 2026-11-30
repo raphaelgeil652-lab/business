@@ -203,6 +203,7 @@ def felder(d):
     f["_gs_zusatz"] = zusatz
     f["_gs_alle"] = gw
     f["_bewertungen"] = d.get("bewertungen") or {}
+    f["_saison"] = (SAISON_ARG or d.get("saison") or "").strip().lower() if f["_gs"] else ""
     f["gs_haupt"] = f["_gs_haupt"][0] if haupt else ""
     f["gs_haupt_kurz"] = re.sub(r"\s*\(.*?\)", "", f["gs_haupt"]).strip()
     f["gs_weitere_satz"] = (" Außerdem verlosen wir: " + ", ".join(gw[1:]) + ".") if len(gw) > 1 else ""
@@ -222,7 +223,7 @@ def felder(d):
     f["gs_bis"] = gs.get("bis") or ""
     f["gs_bis_kurz"] = (gs.get("bis") or "")[:6]
     f["gs_ziehung"] = gs.get("ziehung") or ""
-    f["kampagne_name"] = f"Gewinnspiel – {f['betrieb']}" if f["_gs"] else f"Beauty – {mod['name']} – {f['betrieb']}"
+    f["kampagne_name"] = f"{M.SAISON[f['_saison']]['name'] if f.get('_saison') in M.SAISON else 'Gewinnspiel'} – {f['betrieb']}" if f["_gs"] else f"Beauty – {mod['name']} – {f['betrieb']}"
     f["gewinnspiel_hinweis"] = ("**Gewinnspiel bei Meta:** Der Anzeigentext enthält schon alles, was Meta verlangt (Teilnahmebedingungen, "
                                 "„keine Verbindung zu Meta“). Nichts davon kürzen. Kein „Markiere Freundinnen“ oder „Teile den Beitrag“ "
                                 "dazuschreiben, das verbietet Meta.\n\n") if f["_gs"] else ""
@@ -368,6 +369,9 @@ def gewinnspiel_anzeigen(f):
         andere = [x for x in haupt if x != h] + f["_gs_zusatz"]
         bezug = " ".join([leist[i] if i < len(leist) and len(haupt) > 1 else (leist[0] if leist else ""), h])
         nutzen = next((t for m, t in M.NUTZEN if re.search(m, bezug, re.I)), "")
+        sz = M.SAISON.get(f.get("_saison") or "")
+        if sz:
+            nutzen = next((t for m, t in sz["nutzen"] if re.search(m, bezug, re.I)), sz["nutzen_standard"])
         wert = re.search(r"\(Wert\s*([^)]+)\)", h)
         if i == 2 and len(haupt) >= 3:  # drei Top-Leistungen: auch die dritte Anzeige bekommt ihren eigenen Gewinn
             vorlage = {**M.GEWINNSPIEL[0], "id": vorlage["id"], "foto": vorlage["foto"]}
@@ -375,6 +379,11 @@ def gewinnspiel_anzeigen(f):
                        .replace("{{gs_nutzen}}", nutzen).replace("{{gs_wert}}", f"Wert {wert.group(1).strip()}" if wert else "")
                        .replace("{{gs_haupt_kurz}}", re.sub(r"\s*\(.*?\)", "", h).strip()).replace("{{gs_haupt}}", h)
                        .replace("{{gs_weitere_satz}}", (" Außerdem verlosen wir: " + ", ".join(andere) + ".") if andere else ""))
+        if sz:
+            a["kicker"], a["saison"] = sz["kicker"], f["_saison"]
+            a["primaer"] = sz["text_vor"] + a["primaer"]
+            if a["id"] == "g3-geschenk" and len(haupt) < 3:
+                a["h1"] = sz["g3_h1"]
         if len(haupt) > 1:
             a["foto"] = f"foto-{5 + i}"
             if i < len(leist):
@@ -402,7 +411,7 @@ def anzeigen_html(f, mod):
         lang = len(re.sub(r"<[^>]+>", "", t["h1"])) > (34 if a["stil"] == "g" else 40)
         fd = f.get("_fotos_da") or {}
         foto = a["foto"] if fd.get(a["foto"], True) else FOTO_ERSATZ.get(a["foto"], "foto-1")
-        teile.append(f'<div class="ad {a["stil"]}" data-creative="{a["id"]}">\n <div class="photo" style="background-image:url(fotos/{foto}.jpg)"></div>\n'
+        teile.append(f'<div class="ad {a["stil"]}{(' saison-' + a["saison"]) if a.get("saison") else ''}" data-creative="{a["id"]}">\n <div class="photo" style="background-image:url(fotos/{foto}.jpg)"></div>\n'
                      f' <div class="band"><p class="kicker">{esc(t["kicker"])}</p>{('<span class="badge">' + esc(t["badge"]) + '</span>') if t["badge"] else ''}{('<p class="hook">' + esc(t["hook"]) + '</p>') if t["hook"] else ''}<h1{' class="lang"' if lang else ''}>{t["h1"]}</h1><p class="sub">{esc(t["sub"])}</p></div>\n'
                      f' <div class="cta">{esc(t["cta"])} <span>→</span></div>\n'
                      + (f' <p class="fine">{esc(t["fine"])}</p>\n' if a["stil"] == "g" and t["fine"] else '') + '</div>')
@@ -512,7 +521,17 @@ def daten_lesen(pfad):
     return d
 
 
+SAISON_ARG = ""
+
+
 def main():
+    global SAISON_ARG
+    if "--saison" in sys.argv:  # z. B. --saison weihnachten (überschreibt "saison" aus dem Text für Claude)
+        i = sys.argv.index("--saison")
+        SAISON_ARG = sys.argv[i + 1] if i + 1 < len(sys.argv) else ""
+        del sys.argv[i:i + 2]
+        if SAISON_ARG and SAISON_ARG not in M.SAISON:
+            sys.exit(f"Unbekannte Saison „{SAISON_ARG}“. Möglich: " + ", ".join(M.SAISON))
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     d = daten_lesen(sys.argv[1])

@@ -484,6 +484,41 @@ NUTZEN = [
     (r"gesicht|facial|kosmetik|peeling|microneed|hydra|aqua", "Reine, strahlende Haut."),
     (r"massage|wellness", "Eine Stunde nur für dich."),
 ]
+# Saison-Fassungen der Gewinnspiel-Anzeigen (Nutzer 30.11.2026): gleiche Gewinne, gleicher Ablauf, nur Aufhänger, Nutzen-Zeile
+# und Farbe des Kickers passen zur Jahreszeit. Gesetzt über "saison" im Text für Claude (oder kunde-anlegen.py --saison …).
+SAISON = {
+    "weihnachten": {
+        "name": "Weihnachts-Gewinnspiel", "kicker": "Weihnachts-Gewinnspiel", "farbe": "#A3201F",
+        "text_vor": "🎄 Unser Weihnachts-Gewinnspiel bei {{betrieb}}!\n",
+        "g3_h1": "{{gs_anzahl}} Gewinne. <em>Dein Termin ist dein Los.</em>",
+        "nutzen": [
+            (r"wimpernlift|lash ?lift", "Wimpern, die über die Feiertage sitzen."),
+            (r"wimpern|lash|extension", "Mit perfekten Wimpern durch die Feiertage."),
+            (r"powder|microblading|augenbrauen ?pigment|permanent", "Perfekte Brauen für jedes Fest."),
+            (r"braue|brow", "Perfekte Brauen für jedes Fest."),
+            (r"lippe|lip", "Festliche Lippen, ganz ohne Lippenstift."),
+            (r"nagel|nägel|gel|manik|pedik", "Festliche Nägel für jede Feier."),
+            (r"laser|achsel|bikini|haarentfern|beine", "Glatte Haut, auch an den Feiertagen."),
+            (r"gesicht|facial|kosmetik|peeling|microneed|hydra|aqua", "Strahlende Haut zum Fest."),
+        ],
+        "nutzen_standard": "Strahlend schön durch die Feiertage.",
+    },
+    "neujahr": {
+        "name": "Neujahrs-Gewinnspiel", "kicker": "Neujahrs-Gewinnspiel", "farbe": "#1F4E79",
+        "text_vor": "✨ Neues Jahr, neues Gewinnspiel bei {{betrieb}}!\n",
+        "g3_h1": "{{gs_anzahl}} Gewinne zum Jahresstart.",
+        "nutzen": [
+            (r"wimpernlift|lash ?lift", "Neues Jahr, geschwungene Wimpern."),
+            (r"wimpern|lash|extension", "Neues Jahr, neuer Augenaufschlag."),
+            (r"powder|microblading|augenbrauen ?pigment|permanent|braue|brow", "Ins neue Jahr mit perfekten Brauen."),
+            (r"nagel|nägel|gel|manik|pedik", "Schöne Nägel ab dem ersten Tag im Jahr."),
+            (r"laser|achsel|bikini|haarentfern|beine", "Jetzt starten, im Sommer glatte Haut."),
+            (r"gesicht|facial|kosmetik|peeling|microneed|hydra|aqua", "Frische Haut zum Jahresstart."),
+        ],
+        "nutzen_standard": "Gönn dir einen schönen Start ins neue Jahr.",
+    },
+}
+
 GEWINNSPIEL = [
     {"id": "g1-hauptgewinn", "stil": "g", "foto": "foto-5", "kicker": "Gewinnspiel", "badge": "{{gs_wert}}", "hook": "{{gs_nutzen}}",
      "h1": "Gewinne {{gs_haupt_kurz}}", "sub": "{{gs_weitere_kurz}}", "fine": "Mit deinem gebuchten Termin automatisch im Lostopf.",
