@@ -3,6 +3,12 @@
 Aufsatz auf `service-module.md`. **Das LP-Skelett und das Ad-Skelett bleiben identisch** — getauscht
 werden nur Angebot, Headline und Frist. Keine neue Mechanik, nur ein saisonaler Anlass.
 
+> **Eingeordnet am 30.11.2026 nach der Marktrecherche** ([`marktlage-q1-2027.md`](marktlage-q1-2027.md)):
+> Weihnachten ist ein **Türöffner im Gespräch**, nicht die Strategie. Die Kampagne, die du
+> verkaufst, ist die **Januar-Welle** — Januar und Februar sind nachweislich die schwächsten
+> Werkstattmonate, und genau dort ist deine Werbung für den Betrieb am meisten wert. Dieses
+> Dokument gilt weiter für die acht Tage vom 14. bis 23.12. und für den Januar-Umschwung.
+
 ---
 
 ## Zuerst die unangenehme Rechnung
