@@ -111,6 +111,50 @@ Leeres Dach von der Straße oder per Drohne → Montageteam bei der Arbeit (2–
 fertige Anlage in der Abendsonne. Untertitel: „Gleiches Dach. [Montagedauer] später.“
 Zweite Variante: Inhaber 20 Sekunden selbst vor der Kamera: „Ich bin [Name] aus [Ort] …“
 
+## Marktlage EEG 2027 (Recherche 30.11.2026) — und was das für die Werbung heißt
+
+Der Stand, bevor jemand auf die Idee kommt, mit der Frist zu werben:
+
+- **Stichtag für die alten Sätze ist der 31.12.2026 — und zwar die technische Inbetriebnahme**,
+  nicht Bestellung oder Vertragsunterschrift; die Anmeldung im Marktstammdatenregister gehört dazu
+  ([netz-trends](https://www.netz-trends.de/einspeiseverguetung-stichtag-31-dezember-2026-eeg-2027-entwurf-5-2-cent-36-monate/),
+  [ennergy](https://ennergy.de/einspeiseverguetung-sichern/)). Für alles, was ab jetzt verkauft
+  wird, ist dieser Zug **abgefahren**.
+- Der Kabinettsentwurf vom 29.07.2026 wollte die feste Vergütung für Neuanlagen ab 2027 streichen
+  und durch eine Übergangszahlung von rund 5,2 ct/kWh über höchstens 36 Monate ersetzen
+  ([pv magazine](https://www.pv-magazine.de/2026/08/24/das-eeg-2027-veraendert-den-photovoltaik-markt-aber-anders-als-viele-befuerchten/)).
+- **Mitte November 2026 hat sich die Koalition aber geeinigt: für Anlagen bis 25 kW bleibt die
+  feste Vergütung**, die 50-%-Einspeisegrenze soll erst ab 26 kW greifen
+  ([agrarheute](https://www.agrarheute.com/energie/eeg-2027-einspeiseverguetung-fuer-kleine-pv-anlagen-bleiben-643963),
+  [erding-solar](https://www.erding-solar.de/news-eeg-novelle-2027.html)).
+  25 kW deckt praktisch jedes Einfamilienhaus ab.
+- **Noch nicht beschlossen.** Abstimmung in Bundestag und Bundesrat war für Dezember 2026 geplant,
+  Höhe und Laufzeit sind offen, und die Union knüpft ihre Zustimmung an das Netzpaket
+  ([verdasol](https://verdasol.de/blog/einspeiseverguetung-2027-stand)). Vor jeder Aussage in einer
+  Anzeige den **aktuellen Gesetzesstand** prüfen (BT-Drs. 21/7867).
+
+**Was daraus folgt:**
+
+1. **Kein Nachfrage-Einbruch zu erwarten** — die Grundlage für das Einfamilienhaus-Geschäft bleibt
+   voraussichtlich bestehen.
+2. **Die Verunsicherung ist riesig.** Monatelange Schlagzeilen „Einspeisevergütung fällt weg" haben
+   bei Hausbesitzern genau eine Frage hinterlassen: *lohnt sich das 2027 überhaupt noch?* Die
+   Dauerkampagne **kostenlose Wirtschaftlichkeitsprüfung** beantwortet exakt diese Frage. Sie ist
+   damit nicht nur die richtige Kampagne, sondern gerade die bestmögliche.
+3. **Die Erzählung verschiebt sich von Einspeisen zu Eigenverbrauch.** Was in die Anzeigen gehört,
+   ist der selbst verbrauchte Strom und der Speicher, nicht die Vergütung.
+4. **Speicher nachrüsten wird das Produkt mit dem klarsten Rückenwind.** Über 2 Millionen PV-Anlagen
+   in Deutschland wurden ohne Speicher gebaut; eine AC-Nachrüstung liegt grob bei 5.000–11.000 €,
+   der Nullsteuersatz gilt auch dabei. Das ist ein eigenes Modul wert, sobald der erste Kunde läuft.
+
+> ### ⛔ Harte Regel: nicht mit der Frist werben
+>
+> Keine Anzeige und keine Landingpage mit „Sichern Sie sich noch die alte Einspeisevergütung",
+> „nur noch bis 31.12." oder „letzte Chance vor dem EEG 2027". Zwei Gründe, jeder für sich reicht:
+> die Frist verlangt die **Inbetriebnahme** bis 31.12.2026 und ist für Neuverkäufe nicht mehr
+> erreichbar — und für Anlagen bis 25 kW bleibt die Vergütung aller Voraussicht nach ohnehin.
+> Das wäre irreführende Werbung, und **der Betrieb haftet, nicht wir**.
+
 ## Regeln speziell für PV-Werbung
 
 - **Zahlen nur als Beispielrechnung.** Vorher/Nachher-Beträge immer mit offengelegten Annahmen und Quelle und dem Zusatz „keine Zusage“. Nie „Sie sparen garantiert …“, kein „Strom gratis“, keine Amortisationszeit als Versprechen. Das ist ein Abmahnrisiko (vgl. LG Frankfurt gegen Viessmann-Solarwerbung); einmal rechtlich prüfen lassen.
