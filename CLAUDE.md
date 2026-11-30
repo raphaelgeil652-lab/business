@@ -60,6 +60,11 @@ kein „Gate", kein „Register", kein „Protokoll", kein „Prompt".
 
 **Für die Zeit des Programms gilt:** Das Business liegt von Oktober bis Februar auf Standby,
 ab März kommt es kontrolliert zurück. Wochenenden zu Hause sind ausdrücklich business-frei.
+
+> **Ausnahme, vom Nutzer am 30.11.2026 entschieden:** Vom **12.12.2026 bis 11.01.2027** ist Urlaub,
+> und der Urlaub geht komplett in die **Kfz-Kundenakquise**. Der Nutzer macht das Geschäft ab jetzt
+> **allein**. Plan, Lernplan und Weihnachts-Aktion stehen unter „Aktive Nische: Kfz-Betriebe".
+> Danach gilt das Standby wieder bis März.
 In [`entwicklung/werkzeuge/mit-claude-arbeiten.md`](entwicklung/werkzeuge/mit-claude-arbeiten.md)
 stehen fünf feste Termine mit fertigen Texten zum Kopieren (Monatsabrechnung · wenn es nicht
 läuft · Gespräch nachbesprechen · Regeln prüfen · Schluss-Abrechnung). Bei diesen Terminen ist
@@ -79,7 +84,7 @@ muss die Routine mitgeändert werden.
 |---|---|---|
 | **Kfz-Betriebe** | **aktiver Fokus** (seit Juli 2026) | `nischen/autowerkstaetten/` |
 | Küchenstudios | zurückgestellt, vollständig erhalten | `nischen/kuechenstudios/` |
-| Photovoltaik | **Probelauf** mit erfundenem Kunden (Nov. 2026), geplant mit Kollegen aus dem PV-Vertrieb | `nischen/photovoltaik/` |
+| Photovoltaik | **Probelauf** mit erfundenem Kunden (Nov. 2026). War mit einem Kollegen aus dem PV-Vertrieb geplant — **der Nutzer macht ab 30.11.2026 allein weiter**, das Material bleibt vollständig erhalten | `nischen/photovoltaik/` |
 
 **Photovoltaik:** Grundlage ist das nischenneutrale Betriebshandbuch (Claude-Doc,
 https://claude.ai/artifact/7DSh95Hfrp17kLRnNLXftN) und `modul-photovoltaik.md`.
@@ -192,6 +197,24 @@ ein Ölwechsel für 80 € kann das nie tragen. Bietet ein Betrieb nur Kleinteil
 3. **Speed-to-Lead** — Rückruf unter 1 Stunde. Größter Einzelhebel, größer als jeder Anzeigentext.
 
 Region: Pfullendorf / Landkreis Sigmaringen + Umland. Zielradius je Kampagne **max. ~25 km**.
+**Nicht verwechseln:** Die 25 km sind der *Werberadius der Kunden*. Der *Verkaufsradius* des Nutzers
+ist 40–50 km (Sigmaringen, Meßkirch, Mengen, Bad Saulgau, Stockach, Überlingen …) — in 25 km um
+Pfullendorf gibt es nicht genug Betriebe für einen Akquise-Monat.
+
+### Akquise-Monat 12.12.2026 – 11.01.2027 (laufend)
+
+- `akquise/plan-12-12-bis-11-01.md` — **das Arbeitsdokument**: vier Phasen, Tagesziele, Lernplan
+  mit 16 geprüften YouTube-Videos, Trichter-Zahlen, Notfallliste wenn es nicht läuft.
+- `weihnachts-aktion.md` — Weihnachts- und Januar-Angebote je Service-Modul, Gutschein-Mechanik,
+  Pflichten beim Gutschein, der Januar-Umschwung.
+- **Akquise-Zentrale** (Artifact, Handy): https://claude.ai/artifact/NFZBwXW1UoK6ffErZzjMbT —
+  zeigt täglich von selbst, was dran ist; Skript, Einwände, Vorlagen, und der **Besuchs-Zähler**.
+  Die Besuche liegen in der Artifact-Datenbank (`kontakte`), Claude kann sie lesen und auswerten.
+
+**Kanal-Regel (rechtlich, gilt dauerhaft):** Kalt wird **persönlich** reingegangen oder
+**angerufen** (B2B, § 7 Abs. 2 Nr. 2 UWG, mutmaßliche Einwilligung). **Kalte Werbe-Mails und kalte
+Instagram-DMs sind nicht erlaubt**, auch zwischen Firmen — Mail und DM nur als *warmer* Nachfass
+nach persönlichem Kontakt. Die Vorlagen in der Zentrale sind entsprechend alle warm.
 
 ---
 
@@ -220,8 +243,10 @@ Region: Pfullendorf / Landkreis Sigmaringen + Umland. Zielradius je Kampagne **m
 - `nische.md` — 5-Punkte-Filter auf Kfz, Leitplanke „Service egal, Ticketwert nicht", Zielkunden-Profil
 - `service-module.md` — **der Baukasten**, 7 Module mit Offer + Ad-Copy + LP-Texten
 - `recherche-landingpages.md` — Marktrecherche mit Quellen: was in der Branche konvertiert
+- `weihnachts-aktion.md` — Weihnachts-/Januar-Angebote je Modul (Dez. 2026)
 - `akquise/` — `verkaufsskript.md` (Vor-Ort + die 2 entscheidenden Fragen), `angebot-vertrag.md`,
-  `onboarding-email.md`, `klienten-leads.csv`, `fahrplan-erster-umsatz.md`
+  `onboarding-email.md`, `klienten-leads.csv`, `fahrplan-erster-umsatz.md`,
+  `plan-12-12-bis-11-01.md` (Akquise-Monat)
 - `seiten/` — `pitch/index.html` (iPad-Verkaufsseite, **Bilder eingebettet → offline nutzbar**),
   `landingpage/` (`index.html` + `danke.html` + README)
 
@@ -359,6 +384,11 @@ Monatshälfte (je früher die Unterschrift, desto mehr Retainer-Monate zählen n
 Hebel = **jetzt akquirieren**: Kfz-Betriebe vor Ort abklappern, 15–25 Kontakte pro Woche
 (`nischen/autowerkstaetten/akquise/verkaufsskript.md`). Nächster Schritt:
 `nischen/autowerkstaetten/akquise/fahrplan-erster-umsatz.md`.
+
+**Stand 30.11.2026:** Der Akquise-Monat ab dem 12.12. ist geplant und steht in
+`akquise/plan-12-12-bis-11-01.md`. **Offener Engpass: `klienten-leads.csv` hat nur 9 Einträge** —
+für den Monat werden 60 gebraucht. Das ist die erste Aufgabe am 12.12. und kann von Claude
+erledigt werden.
 
 Der große Automatik-Überbau (GHL/n8n/CAPI) kommt erst ab ~10 Kunden. Für PV läuft ab Kunde 1 die
 schlanke Zentrale (Google-Tabelle + Apps Script, kostenlos), auf Wunsch des Nutzers.

@@ -11,6 +11,21 @@ bei allen identisch.
 
 ---
 
+## 🔴 Läuft gerade: Akquise-Monat 12.12.2026 – 11.01.2027
+
+Urlaub, allein, Vollgas. Ziel: **60 Erstkontakte → 3–5 Abschlüsse.**
+
+| | |
+|---|---|
+| **[Akquise-Zentrale](https://claude.ai/artifact/NFZBwXW1UoK6ffErZzjMbT)** ⭐ | Die Handy-Seite für unterwegs: zeigt täglich von selbst, was dran ist. Tagesplan, 16 Lernvideos, Skript, Einwände, Vorlagen, Weihnachts-Angebote und der Besuchs-Zähler. |
+| [`akquise/plan-12-12-bis-11-01.md`](akquise/plan-12-12-bis-11-01.md) | Der ganze Plan zum Nachlesen: vier Phasen, Tagesziele, Lernplan, was tun wenn es nicht läuft |
+| [`weihnachts-aktion.md`](weihnachts-aktion.md) | Weihnachts- und Januar-Angebote je Modul, Gutschein-Mechanik |
+
+**Kanal-Regel:** Kalt gehst du **persönlich rein** oder **rufst an**. Kalte Werbe-Mails und kalte
+Instagram-DMs sind auch zwischen Firmen nicht erlaubt — Mail und DM nur als warmer Nachfass.
+
+---
+
 ## Zum Zeigen
 
 | Seite | Was es ist | Öffnen |
