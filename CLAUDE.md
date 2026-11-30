@@ -88,25 +88,68 @@ muss die Routine mitgeändert werden.
 
 **Photovoltaik:** Grundlage ist das nischenneutrale Betriebshandbuch (Claude-Doc,
 https://claude.ai/artifact/7DSh95Hfrp17kLRnNLXftN) und `modul-photovoltaik.md`.
-**Das Vorlagen-System `nischen/photovoltaik/vorlagen/` ist der Weg für jeden PV-Kunden**
-(Anleitung: `vorlagen/LIES-MICH.md`): ausfüllbare Tabellen (`tabellen/00–05*.xlsx`: Agentur-
-Stammdaten, Steckbrief mit Pflichtcheck, Onboarding, Anfragen-und-Report, Akquise, Rechnungen),
+**Der Ablauf steht in `nischen/photovoltaik/ANLEITUNG.md`** (Vorbereiten + 8 Schritte in der
+Reihenfolge, wie man an den Kunden rangeht; einfache Sprache, auch für den Kollegen). Sie ist die eine
+Ablaufbeschreibung: Finder-Ordner, Kunden-README, Checkliste der Zentrale, Verkaufsskript und
+`hilfe-einrichten.md` folgen ihren Schritten und Namen; bei Änderungen alle zusammen nachziehen.
+Nutzer-Vorgabe: einfachster Start, alles in Reihenfolge, Überschriften sagen, worauf man klickt;
+drin ist alles, was einfache, sichere Abläufe garantiert, raus, was nichts bringt.
+**Drei Teile:** (1) **Steckbrief** `vorlagen/tabellen/01-steckbrief.xlsx` — Quelle für alles pro Kunde,
+prüft selbst ob der Kunde passt, schlägt das Budget vor; Blatt „Deine Daten“ füllt der Nutzer einmal
+in der Vorlage aus (ohne IBAN/Steuernr.). Neues Feld nur, wenn eine Vorlage es nutzt.
+(2) **`kunde-anlegen.py <steckbrief> [fotos…]`** → `kunden/<kürzel>/`, dann
+`werkzeuge/clickculture-ordner-bauen.py --kunde <kürzel> <ziel>` → ZIP mit sprechenden Namen
+(0 Übersicht … 11 Teilnahmebedingungen) an den Nutzer. Fotos werden zugeordnet, gedreht, auf 1.600 px
+verkleinert (auch HEIC). Seitenadresse = `https://<kürzel>.netlify.app`, Formulare tragen das
+versteckte Feld `kunde`. (3) **Die Zentrale** `zentrale/` — Google-Tabelle + Apps Script (`Code.gs`),
+kostenlos, beim Nutzer in Google: Netlify-Webhook → Anfrage-Mail an den Kunden mit Knöpfen
+(Zurückgerufen …, mit Bestätigungsseite gegen Link-Scanner), Erinnerung nach 60 Geschäftsminuten,
+Montags-Mail mit Stand-Knöpfen, „Erster Auftrag“, 1. des Monats Werbekosten/Rechnungen, 3. des Monats
+Report-Entwürfe in Gmail, Verlosungsziehung, Akquise-Liste, Checkliste-Spalte je Kunde. Spaltennamen in
+`zentrale-bauen.py` und `Code.gs` müssen zusammenpassen; **nach jeder Änderung `node zentrale/test/test.js`**
+(baut Google nach, spielt alle Abläufe durch). Einrichtung: `zentrale/EINRICHTEN.md`.
+**Probelauf 1 (18.11.2026, fiktiver Kunde „Garten GmbH“) bestanden;** Learnings eingearbeitet: Meta-Klickweg
+in `kampagnen.md` genau in der Reihenfolge der Oberfläche (Nov. 2026), `hilfe-vorbereiten.md` (Seite,
+Portfolio, Business-ID, Konten, deine Daten an zwei Stellen), `hilfe-einrichten.md` (Partnerzugriff
+annehmen, Netlify-Wege, Webhook mit `?key=`, „Events testen“, Seite löschen). Probelauf 2 folgt.
+**Google Ads (19.11.2026, live durchgeklickt bis zur Conversion):** Verwaltungskonto → Kundenkonto darunter
+→ Conversion „Lead-Formular senden“ (Wert 1 €, „keinen Wert“ gibt es nicht mehr) → den Wert `AW-ID/Label`
+holt man im Tag Manager, der sich über „Verwalten → Einrichten“ öffnet (nichts senden). Klickweg in
+`kampagnen.md`; die Kampagnen-Bildschirme ab „Gebote“ sind noch ungeprüft (Google hing mit VPN). Der Kunde
+bekommt mit der Willkommens-Mail die **Zugänge-Anleitung** (`texte/zugaenge-anleitung.md`, Finder „4b“): Meta
+und Google Klick für Klick auch ohne bestehende Konten. Probelauf „wie echt“: ein Kollege spielt den Kunden
+(eigene E-Mail, Konten, Karte), nur Veröffentlichen/Aktivieren entfällt. Livegang nur mit Impressum- und
+Datenschutz-Link des Kunden; seine Datenschutzerklärung muss Netlify, Meta-Pixel und Google Ads nennen.
+**Repo ist öffentlich:** echte Kundenordner (gitignored), Anfragen, IBAN nie ins Repo; nur der fiktive
+Probekunde liegt drin. Netlify kostenlos (300 Credits) war schon nach zwei Testkunden leer → ab dem
+ersten echten Kunden Tarif „Personal“ (ca. 9 $/Monat).
+**Budgetregel PV (Nutzer, nach Rat eines befreundeten Agenturinhabers): Werbebudget ≈
+Auftragswert ÷ 5, Start mit 3.000 €/Monat, nicht unter 2.500 €**, 70 % Meta / 30 % Google. Das
+braucht ca. 5–6 freie Beratungstermine pro Woche; der Steckbrief prüft die Kapazität mit.
+Gilt für PV, nicht für Kfz (dort 300–900 €).
 Textvorlagen mit `{{feld}}`-Platzhaltern (`texte/`), Anzeigen- und Danke-Vorlage, Assets.
+Bedingte Blöcke `<!--VERLOSUNG-->`, `<!--BEWERTUNGEN-->`, `<!--VORHERNACHHER-->`: Bewertungen und
+Vorher/Nachher erscheinen nur mit echtem Material, „eigene Montageteams“ nur bei Steckbrief = Ja.
+Impressum/Datenschutz der Seiten verlinken auf die Webseite des Kunden.
 `vorlagen/werkzeuge/kunde-anlegen.py <steckbrief.xlsx>` erzeugt `kunden/<betrieb>/` komplett
-(Dokumente, 3 Anzeigen-PNGs, 3 Landingpages, Tabellen-Kopien, README). **Nie erzeugte Dateien von
-Hand ändern** — Steckbrief, Vorlage oder Werkzeug ändern und neu erzeugen; `tabellen/` und `fotos/`
-im Kundenordner bleiben dabei erhalten. Leere Steckbrief-Felder erscheinen als `[Feldname]`, nichts
-wird erfunden. `tabellen-bauen.py` baut die leeren Tabellen neu (Agentur-Stammdaten bleiben).
+(Dokumente, Anzeigen-PNGs, Landingpages, Zentrale-Zeile, README). **Nie erzeugte Dateien von
+Hand ändern** — Steckbrief, Vorlage oder Werkzeug ändern und neu erzeugen; `fotos/` bleibt erhalten. Leere Steckbrief-Felder erscheinen als `[Feldname]`, nichts
+wird erfunden. `tabellen-bauen.py` baut den leeren Steckbrief neu.
 `kunden/muster-solartechnik/` ist der **fiktive** Probekunde, vom System erzeugt (Ort/Adresse/Telefon
-bewusst leer). Preise dort nur Vorschlag (850 € / 1.500 €/Monat / 1.000 € Budget), nicht entschieden.
+bewusst leer). Preise dort nur Vorschlag (850 € / 1.500 €/Monat), nicht entschieden; Budget 3.000 € nach Budgetregel.
 **Nicht standortgebunden:** PV-Kunden in ganz Deutschland (Verkauf per Telefon/Video); die Werbung
 jedes Kunden läuft in seinem Einzugsgebiet. **Harte Regel des Nutzers: Kein Pfullendorf und kein
 anderer fester Ort im PV-Material**; Anzeigen nennen gar keinen Ort („Fachbetrieb in Ihrer Region“).
 **Anzeigen-Standard (vom Nutzer festgelegt):** Solardach-Foto oben, darunter Angebot groß, ein Satz,
-Faktenzeile, CTA-Zeile, eine Schrift, keine Verläufe/Icons/Glow. **Einstieg sind ausschließlich drei
-Verlosungen:** ein kostenloses Solarmodul · 3 × 20 % Rabatt auf die erste Bestellung · 3 Stromspeicher
-gratis zur ersten Bestellung (nicht für alle) — kein anderes Gratis-Angebot. Je Verlosung eine
-Landingpage im Anzeigen-Stil. **githack zwischenspeichert alte Versionen** (sogar gelöschte Dateien):
+Faktenzeile, CTA-Zeile, eine Schrift, keine Verläufe/Icons/Glow. **Zwei Kampagnenarten (Nutzer-Entscheidung):**
+(1) **Dauerkampagne kostenlose Wirtschaftlichkeitsprüfung** — 5 Anzeigen, die das Ergebnis zeigen
+(Vorher/Nachher-Kosten, Abschlag, Prüfung, 60-Sekunden-Rechner, 20 Jahre), **die Prüfung gibt es
+sichtbar erst nach der Eintragung** (Schrittleiste „eintragen → wir rechnen → Ergebnis“); Landingpages
+`wirtschaftlichkeit.html` und `rechner.html`; Zahlen nur als gekennzeichnete Beispielrechnung aus
+`vorlagen/rechengrundlage.json` (einzige Quelle, jährlich prüfen). (2) **Saisonaktion Verlosungen,
+nur 2–3 × im Jahr** (Steckbrief „Verlosung gerade aktiv?“): ein kostenloses Solarmodul · 3 × 20 %
+Rabatt · 3 Stromspeicher, jeweils zur ersten Bestellung (nicht für alle), je eine Landingpage.
+Eine „Dach-Analyse“ wird nicht beworben. **githack zwischenspeichert alte Versionen** (sogar gelöschte Dateien):
 Öffnen-Links tragen `?v=N`, nach Änderungen N hochzählen. PV-Seiten laden keine Google Fonts und setzen
 das Pixel erst nach Zustimmung; die Kfz-Vorlage tut beides noch nicht und sollte nachgezogen werden.
 
@@ -186,6 +229,12 @@ nach persönlichem Kontakt. Die Vorlagen in der Zentrale sind entsprechend alle 
 
 - `README.md` — **Start-/Übersichtsseite** mit klickbaren Links zu den fertigen Seiten. Erste Anlaufstelle.
 - `CLAUDE.md` — diese Übersicht. Bei jeder größeren Entscheidung aktuell halten.
+- `werkzeuge/clickculture-ordner-bauen.py` — baut den **Finder-Ordner „Clickculture“** (Texte als
+  Word, Tabellen, Seiten) samt ZIP für den Nutzer; `--kunde <kürzel>` exportiert einen PV-Kunden
+  einzeln. Reihenfolge = Weg zum Kunden: 00 START HIER + 00 Anleitung · 01 Vorbereiten · 02 Kunden
+  finden · 03 Videocall · 04 Kundenordner · 05 Hilfe beim Einrichten · 06 Hintergrund und Wissen ·
+  07 Andere Nischen und Aufträge. Nach Änderungen neu bauen und dem Nutzer schicken.
+- `zentrale/` — die Zentrale (siehe Photovoltaik): `Code.gs`, `zentrale-bauen.py`, `EINRICHTEN.md`, `test/`.
 
 ### `nischen/autowerkstaetten/` — aktiver Fokus
 - `README.md` — Einstieg in die Nische
@@ -341,4 +390,5 @@ Hebel = **jetzt akquirieren**: Kfz-Betriebe vor Ort abklappern, 15–25 Kontakte
 für den Monat werden 60 gebraucht. Das ist die erste Aufgabe am 12.12. und kann von Claude
 erledigt werden.
 
-Der ganze Automatik-Überbau (GHL/n8n/CAPI) kommt erst ab ~10 Kunden.
+Der große Automatik-Überbau (GHL/n8n/CAPI) kommt erst ab ~10 Kunden. Für PV läuft ab Kunde 1 die
+schlanke Zentrale (Google-Tabelle + Apps Script, kostenlos), auf Wunsch des Nutzers.

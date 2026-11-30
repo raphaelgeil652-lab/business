@@ -1,85 +1,100 @@
-# Vorlagen-System Photovoltaik
+# Vorlagen-System Photovoltaik (Technik)
 
-Alles, was du für einen PV-Kunden brauchst, als feste Dateien. Für jeden Kunden in Deutschland
-gleich: **Steckbrief ausfüllen → ein Befehl → kompletter Kundenordner.**
+Wie das System gebaut ist. **Für den Ablauf mit dem Kunden gilt die [Anleitung](../ANLEITUNG.md).**
+Diese Seite ist für Claude und für dich, wenn du wissen willst, was wo liegt und warum.
 
-## So legst du einen neuen Kunden an
+## Die drei Teile
 
-1. **Einmalig:** [`tabellen/00-agentur-stammdaten.xlsx`](tabellen/00-agentur-stammdaten.xlsx)
-   ausfüllen (dein Name, Anschrift, IBAN, Meta Business-ID …). Gilt für alle Kunden.
-2. [`tabellen/01-steckbrief.xlsx`](tabellen/01-steckbrief.xlsx) kopieren und im Verkaufsgespräch
-   ausfüllen. Die gelben Zellen sind die Eingaben, Spalte D zeigt das Format. Blatt
-   „Pflichtcheck“ muss „Kunde passt“ zeigen.
-3. Claude sagen: **„Lege den Kunden aus diesem Steckbrief an“** — oder selbst:
-   ```
-   python3 nischen/photovoltaik/vorlagen/werkzeuge/kunde-anlegen.py <steckbrief.xlsx>
-   ```
-4. Fertig ist `nischen/photovoltaik/kunden/<betrieb>/` mit Vereinbarung, Mails, Kampagnen,
-   drei Anzeigen-Bildern, drei Landingpages, Onboarding- und Anfragen-Tabelle. Die `README.md`
-   dort zeigt, was noch fehlt.
-5. Sobald echte Fotos, Pixel-ID oder Landingpage-Adresse da sind: Fotos in `kunden/<betrieb>/fotos/`
-   legen (Namen `1-modul.jpg`, `2-rabatt.jpg`, `3-speicher.jpg`), Steckbrief ergänzen und
-   **dasselbe nochmal ausführen**. Tabellen und Fotos bleiben dabei erhalten.
-
-## Was hier liegt
-
-### Tabellen (ausfüllbar, Excel / Google Sheets / Numbers)
-
-| Datei | Wofür | Wie oft |
+| Teil | Wo | Was |
 |---|---|---|
-| [`00-agentur-stammdaten.xlsx`](tabellen/00-agentur-stammdaten.xlsx) | deine Daten für Vertrag, Mails, Rechnungen | einmal |
-| [`01-steckbrief.xlsx`](tabellen/01-steckbrief.xlsx) | alles über den Kunden, Pflichtcheck, interne Rechnung | pro Kunde |
-| [`02-onboarding.xlsx`](tabellen/02-onboarding.xlsx) | 27 Schritte von Unterschrift bis Livegang, Fortschritt in % | pro Kunde (wird kopiert) |
-| [`03-anfragen-und-report.xlsx`](tabellen/03-anfragen-und-report.xlsx) | jede Anfrage, Reaktionszeit, Werbekosten, **Monatsreport rechnet sich selbst** | pro Kunde (wird kopiert) |
-| [`04-akquise-pv-betriebe.xlsx`](tabellen/04-akquise-pv-betriebe.xlsx) | PV-Betriebe in ganz Deutschland, Status, Pipeline | eine für alles |
-| [`05-rechnungen.xlsx`](tabellen/05-rechnungen.xlsx) | alle Rechnungen, Fälligkeit, offen/überfällig/bezahlt | eine für alles |
+| **Steckbrief** | [`tabellen/01-steckbrief.xlsx`](tabellen/01-steckbrief.xlsx) | Die Quelle für alles pro Kunde. Blätter: „Steckbrief“ (prüft selbst, ob der Kunde passt, schlägt das Budget vor), „Rechnung intern“, „Deine Daten“ (einmal in der Vorlage ausfüllen) |
+| **Kunde-anlegen** | [`werkzeuge/kunde-anlegen.py`](werkzeuge/kunde-anlegen.py) | Steckbrief (+ Fotos) → kompletter Kundenordner |
+| **Zentrale** | [`../../../zentrale/`](../../../zentrale/) | Google-Tabelle mit Automatik: Anfragen, Erinnerungen, Stand, Checkliste, Werbekosten, Reports, Rechnungen, Akquise |
 
-Farben in allen Tabellen: **gelb = ausfüllen**, blaue Schrift = Eingabe, schwarz/grün = rechnet sich.
-Jede Tabelle hat eine Beispielzeile in grauer Kursivschrift: überschreiben oder löschen.
+## Ein neuer Kunde (was Claude tut)
 
-### Texte (werden pro Kunde automatisch ausgefüllt)
+```
+python3 nischen/photovoltaik/vorlagen/werkzeuge/kunde-anlegen.py <steckbrief.xlsx> [fotos ...]
+python3 werkzeuge/clickculture-ordner-bauen.py --kunde <kürzel> <ausgabeordner>
+```
 
-| Datei | Wofür |
-|---|---|
-| [`vereinbarung.md`](texte/vereinbarung.md) | Vertrag, als PDF unterschreiben lassen |
-| [`willkommens-mail.md`](texte/willkommens-mail.md) | Tag der Unterschrift: Fotos, Zugänge, Bestätigung der Verlosungen |
-| [`rueckruf-leitfaden.md`](texte/rueckruf-leitfaden.md) | für das Büro des Kunden: Anruf in 6 Schritten, SMS, Rückmeldung |
-| [`kampagnen.md`](texte/kampagnen.md) | Meta- und Google-Einstellungen, alle Anzeigentexte |
-| [`teilnahmebedingungen.md`](texte/teilnahmebedingungen.md) | Entwurf, vor Livegang rechtlich prüfen |
-| [`report-mail.md`](texte/report-mail.md) | monatlicher Report an den Kunden |
-| [`abrechnung-mails.md`](texte/abrechnung-mails.md) | Onboarding-Rechnung, Start des Retainers |
+Das erste baut `kunden/<kürzel>/`, das zweite macht daraus den Finder-Ordner mit sprechenden
+Dateinamen als ZIP für den Nutzer. Mehrfach ausführen ist gewollt. **Echte Kundenordner kommen
+nicht ins Repo** (öffentlich, `.gitignore`); nur der fiktive `muster-solartechnik` liegt drin. Die
+Quelle bleibt der Steckbrief beim Nutzer, er schickt ihn bei jeder Änderung mit.
 
-### Texte (allgemein, für die Kundengewinnung)
+Fotos werden nach Namen zugeordnet (`foto-1` … `foto-3` = Titelbilder, `vorher`, `nachher`), sonst der
+Reihe nach als foto-1 … foto-3. Jedes Format (auch HEIC vom iPhone), gedreht wie aufgenommen, auf
+1.600 px verkleinert. Fehlende Titelbilder sind Platzhalter (CC0) und stehen unter „Noch offen“.
 
-| Datei | Wofür |
-|---|---|
-| [`akquise-verkaufsskript.md`](texte/akquise-verkaufsskript.md) | Erstanruf, Videocall, die zwei Fragen, Einwände, Abschluss aus der Ferne |
-| [`akquise-nachfass-mails.md`](texte/akquise-nachfass-mails.md) | nach dem Anruf, nicht erreicht, nach dem Videocall |
+## Was im Steckbrief steht und warum
 
-### Anzeigen und Landingpages
+Nur Felder, die irgendwo gebraucht werden. Neues Feld nur, wenn eine Vorlage es nutzt.
 
-| Datei | Wofür |
-|---|---|
-| [`anzeigen/anzeigen.html`](anzeigen/anzeigen.html) | die drei Anzeigen im festgelegten Stil (Verlosung Modul, 20 %, Speicher) |
-| [`anzeigen/vorschau.html`](anzeigen/vorschau.html) | so sehen sie im Feed und bei Google aus |
-| [`anzeigen/recherche.md`](anzeigen/recherche.md) | Recherche dazu, mit Quellen |
-| [`landingpage/danke.html`](landingpage/danke.html) | Danke-Seite nach dem Absenden |
-| [`assets/`](assets/) | Schrift (selbst gehostet) und Platzhalterfotos (CC0) |
+| Teil | Felder | Wofür |
+|---|---|---|
+| 1 · Im Gespräch | Betrieb, Inhaber, Telefon, E-Mail, Ort, Umkreis, Auftragswert, Termine pro Woche, 3 Ja-Fragen | Anzeigen, Seiten, Werbegebiet, Budget, Entscheidung „passt er?“ |
+| 2 · Vereinbarung | Firmenname, Adresse, Geschäftszeiten, eigenes Team?, Preise, Budget, Prüfungsdauer, Datum, Drive-Ordner | Vertrag, Seiten, Anzeigentexte („eigene Montageteams“ nur bei Ja), Willkommens-Mail, Zentrale |
+| 3 · Vom Kunden | Links zu Impressum und Datenschutz, 2 echte Bewertungen | Fußzeile und Bewertungs-Block der Seiten (ohne Bewertung fällt der Block weg) |
+| 4 · Zum Einrichten | Pixel-ID, Google-Conversion, eigene Adresse (nur falls nötig) | Messung auf den Seiten; Adresse sonst `https://<kürzel>.netlify.app` |
+| 5 · Verlosung | läuft?, Teilnahmeschluss, Ziehung, Speicher | Verlosungs-Anzeigen, -Seiten, Teilnahmebedingungen |
+| Deine Daten | Agentur, Name, Anschrift, E-Mail, Telefon, Kleinunternehmer, Meta-Business-ID, Google-Verwaltungskonto | Vertrag, Mails. IBAN und Steuernummer stehen nur in der Zentrale (für Rechnungen) |
 
-### Werkzeuge
+**Budgetregel:** Auftragswert ÷ 5, zum Start höchstens 3.000 € (ohne Auftragswert 3.000 €), 70 % Meta,
+30 % Google. Unter 2.500 € warnt „Rechnung intern“. Dort steht auch, wie viele Beratungstermine pro
+Woche das Budget bringt; schafft der Betrieb weniger, zeigt das Ergebnis „⚠ Kapazität zu klein“.
 
-| Datei | Was es tut |
-|---|---|
-| [`werkzeuge/kunde-anlegen.py`](werkzeuge/kunde-anlegen.py) | Steckbrief → kompletter Kundenordner |
-| [`werkzeuge/landingpages-bauen.py`](werkzeuge/landingpages-bauen.py) | die drei Verlosungsseiten (wird von kunde-anlegen aufgerufen) |
-| [`werkzeuge/creatives-rendern.js`](werkzeuge/creatives-rendern.js) | Anzeigen-HTML → PNG in Meta-Größe |
-| [`werkzeuge/tabellen-bauen.py`](werkzeuge/tabellen-bauen.py) | baut die leeren Tabellen neu (deine Stammdaten bleiben) |
+## Der Kundenordner
+
+| Im Repo | Im Finder (ZIP) | Wann |
+|---|---|---|
+| `README.md` | 0 Übersicht – was noch fehlt | immer zuerst |
+| `steckbrief.xlsx` | 1 Steckbrief | |
+| `dokumente/vertrag-mail.md` | 2a Vertrag – so verschickst du ihn (Mailtext) | Schritt 4 |
+| `dokumente/vereinbarung.md` | 2b Vertrag – als PDF schicken | Schritt 4 |
+| `dokumente/abrechnung-mails.md` | 3 Rechnung – Mailtext (die Rechnung selbst machst du in der Zentrale) | Schritt 4, 8 |
+| `dokumente/willkommens-mail.md` | 4 Willkommens-Mail | Schritt 4 |
+| `dokumente/zugaenge-anleitung.md` | 4b Zugänge-Anleitung für den Kunden – als PDF an die Willkommens-Mail | Schritt 4 |
+| `dokumente/rueckruf-leitfaden.md` | 5 Rückruf-Leitfaden – als PDF anhängen | Schritt 4 |
+| `zentrale-zeile.txt` | 6 Zeile für die Zentrale | Schritt 4 |
+| `dokumente/kampagnen.md` | 7 Kampagnen – Messung, Meta und Google | Schritt 6 |
+| `landingpage/` | 8 Seiten für Netlify – ganzen Ordner hochziehen | Schritt 6 |
+| `anzeigen/creatives/` | 9 Anzeigen-Bilder – bei Meta hochladen | Schritt 6 |
+| `anzeigen/` | 10 Anzeigen ansehen – vorschau.html öffnen | zum Zeigen |
+| `dokumente/teilnahmebedingungen.md` | 11 Verlosung – Teilnahmebedingungen | nur bei Verlosung |
+| `fotos/` | Fotos – Originale | |
+
+## Zwei Kampagnenarten
+
+| | Dauerkampagne: Wirtschaftlichkeitsprüfung | Saisonaktion: Verlosung |
+|---|---|---|
+| Wann | das ganze Jahr | 2–3 × im Jahr, Steckbrief Teil 5 = Ja |
+| Anzeigen | 5 (Vorher/Nachher, Abschlag, Prüfung, Rechner, 20 Jahre) | 3 (Modul, 20 %, Speicher) |
+| Seiten | `wirtschaftlichkeit.html`, `rechner.html` | `modul.html`, `rabatt.html`, `speicher.html` |
+| Prinzip | Beispielrechnung im Bild, **Prüfung erst nach Eintragung** | 1 Modul bzw. je 3 Gewinner, zur ersten Bestellung; die Zentrale zieht am Tag der Ziehung |
+
+Die Beispielzahlen stehen an **einer** Stelle: [`rechengrundlage.json`](rechengrundlage.json).
+
+## Vorlagen
+
+- `texte/`: Vertrag, Abrechnungs-Mails, Willkommens-Mail, Zugänge-Anleitung, Rückruf-Leitfaden, Kampagnen,
+  Teilnahmebedingungen, Übersicht (`_kunden-readme.md`); allgemein: Verkaufsskript, Nachfass-Mails.
+  Platzhalter `{{feld}}`; bedingte Blöcke `<!--VERLOSUNG-->`, `<!--BEWERTUNGEN-->`, `<!--VORHERNACHHER-->`.
+- `anzeigen/`: `wirtschaftlichkeit.html` (5), `verlosungen.html` (3), `vorschau.html`, `recherche.md`.
+- `landingpage/`: Wirtschaftlichkeitsprüfung, Rechner, Danke-Seite. Verlosungsseiten baut
+  `werkzeuge/landingpages-bauen.py`. Jedes Formular trägt das versteckte Feld `kunde` = Kürzel,
+  daran erkennt die Zentrale den Kunden.
+- `assets/`: Schrift (selbst gehostet), Platzhalterfotos (CC0).
+- `werkzeuge/`: `kunde-anlegen.py`, `landingpages-bauen.py`, `creatives-rendern.js`, `tabellen-bauen.py`.
 
 ## Regeln, die im System stecken
 
-- **Einstieg sind nur die drei Verlosungen**, kein anderes Gratis-Angebot. Rabatt und Speicher
-  gibt es für je 3 Gewinner zur ersten Bestellung, nicht für alle.
-- **Kein fester Ort.** Anzeigen nennen keinen Ort; Kampagnen und Seiten nehmen den Ort aus dem Steckbrief.
-- **Nichts erfinden.** Leere Felder erscheinen sichtbar als `[Feldname]`, nie als ausgedachter Wert.
-- Pixel erst nach Zustimmung, Schrift selbst gehostet, keine Google Fonts.
-- Teilnahmebedingungen sind ein Entwurf: vor dem ersten echten Einsatz prüfen lassen.
+- **Dauerhaft läuft die Wirtschaftlichkeitsprüfung**, die es erst nach der Eintragung gibt.
+  **Verlosungen nur 2–3 × im Jahr**; Rabatt und Speicher für je 3 Gewinner, nicht für alle.
+- **Zahlen nur als gekennzeichnete Beispielrechnung** mit Annahmen und Quelle, nie als Zusage.
+- **Kein fester Ort.** Anzeigen nennen keinen Ort; Kampagnen und Seiten nehmen ihn aus dem Steckbrief.
+- **Nichts erfinden.** Leere Pflichtfelder erscheinen als `[Feldname]` und stehen unter „Noch offen“.
+  Bewertungen und Vorher/Nachher fallen ohne echtes Material ganz weg. „Eigene Montageteams“ nur bei Ja.
+- Meta-Pixel und Google-Conversion erst nach Zustimmung, Schrift selbst gehostet, keine Google Fonts.
+  Der Google-Tag lädt nach Zustimmung schon auf der Einstiegsseite (merkt sich den Klick, `gclid`), die
+  Danke-Seite meldet dann die Conversion. Nur auf der Danke-Seite würde Google nichts zuordnen.

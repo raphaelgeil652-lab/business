@@ -9,7 +9,7 @@ Diese Startseite ist deine Übersicht.
 |---|---|---|
 | 🚗 **Kfz-Betriebe** (Werkstätten, Aufbereiter, Folierer) | **aktiver Fokus** | [`nischen/autowerkstaetten/`](nischen/autowerkstaetten/) |
 | 🍳 Küchenstudios | zurückgestellt (vollständig erhalten) | [`nischen/kuechenstudios/`](nischen/kuechenstudios/) |
-| ☀️ Photovoltaik | Vorlagen-System fertig, Probelauf mit erfundenem Kunden | [`nischen/photovoltaik/`](nischen/photovoltaik/) |
+| ☀️ Photovoltaik | System mit Zentrale (Automatik) fertig, Probelauf mit erfundenem Kunden | [`nischen/photovoltaik/`](nischen/photovoltaik/) |
 | ☕ **Tagwerk** (Demo-Webseite, erfundene Kaffeemarke) | Vorzeige-Stück für Webseitenbau | [`nischen/tagwerk/`](nischen/tagwerk/) |
 | 🌿 **Alex Außenanlagen** (Pfullendorf) | Webseiten-Kunde: Garten, Erdarbeiten, Pflaster | [`nischen/alex-aussenanlagen/`](nischen/alex-aussenanlagen/) |
 | 🏄 **Wakepark Pfullendorf** | Webseiten-Entwurf: Wasserskianlage am Seepark Linzgau | [`nischen/wakepark-pfullendorf/`](nischen/wakepark-pfullendorf/) |
@@ -55,15 +55,17 @@ Klick auf **Öffnen**, dann geht die fertige Seite im Browser auf. Auf dem iPad 
 
 ### ☀️ Photovoltaik — Probelauf (erfundener Kunde „Muster Solartechnik“)
 
-**Komplettes System mit allen Vorlagen:** Steckbrief ausfüllen → ein Befehl → fertiger Kundenordner.
+**Steckbrief ausfüllen → Claude erzeugt den Kundenordner → die Zentrale erledigt die Routine.**
 
 | Was | Öffnen |
 |---|---|
-| **Das System** ⭐ alle Tabellen, Texte, Anzeigen, Landingpages, Werkzeuge | [Öffnen](nischen/photovoltaik/vorlagen/LIES-MICH.md) |
-| **Fahrplan** 26 Schritte vom ersten Anruf bis zum laufenden Kunden | [Öffnen](nischen/photovoltaik/README.md) |
+| **Anleitung** ⭐ vom ersten Anruf bis zur laufenden Kampagne, in Reihenfolge | [Öffnen](nischen/photovoltaik/ANLEITUNG.md) |
+| **Zentrale einrichten** (Google-Tabelle mit Automatik, einmal 20 Minuten) | [Öffnen](zentrale/EINRICHTEN.md) |
+| Übersicht Photovoltaik | [Öffnen](nischen/photovoltaik/README.md) |
 | Steckbrief zum Ausfüllen | [Öffnen](nischen/photovoltaik/vorlagen/tabellen/01-steckbrief.xlsx) |
-| Anzeigen des Probekunden | [Öffnen](https://raw.githack.com/raphaelgeil652-lab/business/main/nischen/photovoltaik/kunden/muster-solartechnik/anzeigen/vorschau.html?v=4) |
-| Landingpages des Probekunden (je Verlosung) | [Modul](https://raw.githack.com/raphaelgeil652-lab/business/main/nischen/photovoltaik/kunden/muster-solartechnik/landingpage/modul.html?v=4) · [20 %](https://raw.githack.com/raphaelgeil652-lab/business/main/nischen/photovoltaik/kunden/muster-solartechnik/landingpage/rabatt.html?v=4) · [Speicher](https://raw.githack.com/raphaelgeil652-lab/business/main/nischen/photovoltaik/kunden/muster-solartechnik/landingpage/speicher.html?v=4) |
+| Anzeigen des Probekunden (beide Kampagnenarten) | [Öffnen](https://raw.githack.com/raphaelgeil652-lab/business/main/nischen/photovoltaik/kunden/muster-solartechnik/anzeigen/vorschau.html?v=9) |
+| Landingpages Dauerkampagne | [Wirtschaftlichkeitsprüfung](https://raw.githack.com/raphaelgeil652-lab/business/main/nischen/photovoltaik/kunden/muster-solartechnik/landingpage/wirtschaftlichkeit.html?v=9) · [Rechner](https://raw.githack.com/raphaelgeil652-lab/business/main/nischen/photovoltaik/kunden/muster-solartechnik/landingpage/rechner.html?v=9) |
+| Landingpages Verlosung (2–3 × im Jahr) | [Modul](https://raw.githack.com/raphaelgeil652-lab/business/main/nischen/photovoltaik/kunden/muster-solartechnik/landingpage/modul.html?v=9) · [20 %](https://raw.githack.com/raphaelgeil652-lab/business/main/nischen/photovoltaik/kunden/muster-solartechnik/landingpage/rabatt.html?v=9) · [Speicher](https://raw.githack.com/raphaelgeil652-lab/business/main/nischen/photovoltaik/kunden/muster-solartechnik/landingpage/speicher.html?v=9) |
 | Betriebshandbuch (nischenneutral) | [Öffnen](https://claude.ai/artifact/7DSh95Hfrp17kLRnNLXftN) |
 
 ### 🏮 China Restaurant Chinatown — Einzelkunde (Pfullendorf)
